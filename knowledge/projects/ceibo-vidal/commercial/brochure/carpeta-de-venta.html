@@ -670,8 +670,8 @@
       overflow: visible;
     }
     .tipo:last-child { border-bottom: none; }
-    .tipo > * { grid-column: 1; }
-    .tipo > .tipo-thumb { grid-column: 2; grid-row: 1 / span 6; align-self: center; justify-self: end; }
+    .tipo-copy { grid-column: 1; align-self: center; }
+    .tipo > .tipo-thumb { grid-column: 2; grid-row: auto; align-self: center; justify-self: end; }
     .tipo-thumb {
       height: auto; margin: 0; padding-top: 0; box-sizing: border-box; background: transparent; border-radius: 0; overflow: hidden;
       justify-content: flex-start; align-items: flex-start;
@@ -697,6 +697,17 @@
     .tipo-split { margin-top: 6px; font-size: 12.5px; }
     .tipo-prog { padding-top: 10px; font-size: 12.5px; }
     .tipo .tipo-split, .tipo .tipo-prog { max-width: 21em; }
+    .tipo-split { white-space: nowrap; }
+    .tipo-desde {
+      margin-top: 8px;
+      font-family: var(--serif); font-weight: 400;
+      font-size: 18px; letter-spacing: -0.02em; line-height: 1; color: var(--musgo);
+    }
+    .tipo-desde span {
+      font-family: var(--sans); font-size: 10px; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--niebla);
+      margin-right: 7px;
+    }
 
 
     /* ══════════════════════════════════════
@@ -2096,28 +2107,34 @@
     </div>
     <div class="tipo-grid">
       <article class="tipo">
+        <div class="tipo-copy">
+          <h3>3 ambientes - Unidad A</h3>
+          <div class="where">Frente</div>
+          <div class="tipo-hero"><span class="n">82</span><span class="u">m²</span></div>
+          <div class="tipo-split">71 m² cubiertos · 11 m² balcón</div>
+          <p class="tipo-desde"><span>Desde</span>USD 234.715</p>
+        </div>
         <div class="tipo-thumb"><img class="axo" src="assets/axo_3amb_top_v1.png" alt="Axonométrica 3 ambientes" /></div>
-        <h3>3 ambientes - Unidad A</h3>
-        <div class="where">Frente</div>
-        <div class="tipo-hero"><span class="n">82</span><span class="u">m²</span></div>
-        <div class="tipo-split">71 m² cubiertos · 11 m² balcón</div>
-        <p class="tipo-prog">Habitación principal con baño en suite, segundo dormitorio con baño completo, balcón corrido y aterrazado.</p>
       </article>
       <article class="tipo">
+        <div class="tipo-copy">
+          <h3>Monoambiente - Unidad B</h3>
+          <div class="where">Contrafrente</div>
+          <div class="tipo-hero"><span class="n">37</span><span class="u">m²</span></div>
+          <div class="tipo-split">34 m² cubiertos · 3 m² balcón</div>
+          <p class="tipo-desde"><span>Desde</span>USD 101.660</p>
+        </div>
         <div class="tipo-thumb"><img class="axo" src="assets/axo_1amb_top_v1.png" alt="Axonométrica monoambiente" /></div>
-        <h3>Monoambiente - Unidad B</h3>
-        <div class="where">Contrafrente</div>
-        <div class="tipo-hero"><span class="n">37</span><span class="u">m²</span></div>
-        <div class="tipo-split">34 m² cubiertos · 3 m² balcón</div>
-        <p class="tipo-prog">Ambiente integrado, baño completo y cocina completa.</p>
       </article>
       <article class="tipo">
+        <div class="tipo-copy">
+          <h3>2 ambientes - Unidad C</h3>
+          <div class="where">Contrafrente</div>
+          <div class="tipo-hero"><span class="n">54</span><span class="u">m²</span></div>
+          <div class="tipo-split">48 m² cubiertos · 6 m² balcón</div>
+          <p class="tipo-desde"><span>Desde</span>USD 149.564</p>
+        </div>
         <div class="tipo-thumb"><img class="axo" src="assets/axo_2amb_top_v1.png" alt="Axonométrica 2 ambientes" /></div>
-        <h3>2 ambientes - Unidad C</h3>
-        <div class="where">Contrafrente</div>
-        <div class="tipo-hero"><span class="n">54</span><span class="u">m²</span></div>
-        <div class="tipo-split">48 m² cubiertos <br/>6 m² balcón</div>
-        <p class="tipo-prog">Habitación con baño en suite, toilette y balcón corrido.</p>
       </article>
     </div>
     <div class="tipo-lower">

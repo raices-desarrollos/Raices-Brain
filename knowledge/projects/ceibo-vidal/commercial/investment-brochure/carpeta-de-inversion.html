@@ -1,0 +1,3145 @@
+<!DOCTYPE html>
+<!-- ARCHIVO GENERADO por build.mjs. No editar a mano: los cambios se pierden al recompilar. -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ceibo Vidal — Carpeta de inversión · Vidal 3849</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+U:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Identidad: CSS de la carpeta de venta (../brochure/carpeta-de-venta.html) -->
+  <style>
+    :root {
+      --ink: #21201E;
+      --lino: #F0EDE6;
+      --blanco: #F8F7F4;
+      --suelo: #E8E3DA;
+      --tierra: #5F4632;
+      --arena: #C4A97D;
+      --liquen: #7E8E5F;
+      --musgo: #536245;
+      --ceibo: #B85C42;
+      --niebla: #6E6F68;
+      --carbon: #101210;
+      --caliza: #D1C7BA;
+      --line: rgba(133, 96, 64, 0.22);
+      --line-dark: rgba(248, 247, 244, 0.14);
+      --serif: "M PLUS U", sans-serif;
+      --sans: Montserrat, sans-serif;
+      --page-w: 794px;
+      --page-h: 1123px;
+      --mg: 52px;
+      --header-h: 52px;
+      --footer-h: 44px;
+      --col-gap: 24px;
+      --radius: 8px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--sans);
+      background: #C9C4BB;
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ─── Document ─── */
+    .page {
+      width: var(--page-w);
+      height: var(--page-h);
+      min-height: var(--page-h);
+      max-height: var(--page-h);
+      margin: 28px auto;
+      background: var(--lino);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 40px rgba(26, 26, 24, 0.22);
+    }
+    .page:not(.cover) { padding-bottom: var(--footer-h); }
+    .page--dark { background: #21201E; color: var(--blanco); }
+    .page--blanco { background: var(--blanco); }
+    .page--suelo { background: var(--suelo); }
+    body[data-edicion="comercial"] .page--restricted,
+    body[data-edicion="completa"] .page--market { display: none !important; }
+    body[data-edicion="precios"] .page:not(.page--prices) { display: none !important; }
+    .logo { display: flex; align-items: center; }
+    .logo-mark {
+      display: block;
+      height: 30px;
+      width: auto !important;
+      max-width: none !important;
+      object-fit: contain;
+      object-position: left center;
+      align-self: flex-start;
+      flex: 0 0 auto;
+    }
+
+    /* ─── Header / Footer ─── */
+    .ph, .pf {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 var(--mg);
+      flex-shrink: 0;
+    }
+    .ph {
+      height: var(--header-h);
+      border-bottom: 0.75px solid var(--line);
+    }
+    .ph--dark { border-bottom-color: var(--line-dark); }
+    .pid {
+      font-family: Montserrat, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--carbon);
+    }
+    .ph--dark .pid { color: var(--caliza); }
+    .pf {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: var(--footer-h);
+      border-top: 0.75px solid var(--line);
+    }
+    .pf--dark { border-top-color: var(--line-dark); }
+    .pf span {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--niebla);
+    }
+    .pf--dark span { color: rgba(248, 247, 244, 0.42); }
+
+    /* ─── Type ─── */
+    .kicker {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--arena);
+    }
+    .kicker--light { color: rgba(248, 247, 244, 0.5); }
+    .kicker--arena { color: var(--arena); }
+    .serif-title {
+      font-family: var(--serif);
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      line-height: 1.08;
+    }
+    .body {
+      font-size: 14.5px;
+      line-height: 1.62;
+      font-weight: 400;
+      color: var(--tierra);
+      max-width: 34em;
+    }
+    .muted {
+      font-size: 11px;
+      line-height: 1.55;
+      color: var(--niebla);
+    }
+    .accent {
+      width: 28px;
+      height: 2px;
+      background: var(--arena);
+      margin-top: 12px;
+    }
+    .accent--musgo { background: var(--musgo); }
+    .render-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* ─── Metric ─── */
+    .metric .lbl {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--niebla);
+      margin-bottom: 6px;
+    }
+    .metric .val {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 20px;
+      color: var(--ink);
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+
+    /* ══════════════════════════════════════
+       1. COVER
+       ══════════════════════════════════════ */
+    .cover { background: #21201E; }
+
+    /* Guarda: página de marca previa a la portada. Sin texto ni numeración.
+       Logo en caliza (#D1C7BA) sobre carbón (#101210). */
+    .cover--seal {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-bottom: 7%; /* centro óptico: un poco por encima del geométrico */
+      background: #101210;
+    }
+    .cover--seal img {
+      display: block;
+      height: 410px;
+      width: auto;
+      max-width: none;
+    }
+    .cover--seal .seal-cap {
+      position: absolute;
+      left: 0; right: 0; bottom: 52px;
+      text-align: center;
+      font-family: Montserrat, sans-serif;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: rgba(248,247,244,0.5);
+    }
+    .cover-hero { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+    .cover-hero .render-img {
+      object-fit: cover;
+      object-position: center 42%;
+      transform: scale(1.04);
+      transform-origin: center 46%;
+    }
+    .cover-grad-top {
+      position: absolute; inset: 0 0 auto; height: 150px; z-index: 1;
+      background: linear-gradient(to bottom, rgba(26,26,24,0.72), transparent);
+    }
+    .cover-grad-bot {
+      position: absolute; inset: auto 0 0; height: 44px; z-index: 1;
+      background: linear-gradient(to top, #21201E, transparent);
+    }
+    .cover-bar {
+      position: absolute; top: 0; left: 0; right: 0; z-index: 2;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 22px var(--mg);
+    }
+    .cover-bar span {
+      font-size: 8px; font-weight: 500; letter-spacing: 0.10em;
+      text-transform: uppercase; color: var(--caliza);
+    }
+    .cover-copy {
+      flex-shrink: 0;
+      background: #21201E;
+      padding: 24px var(--mg) 18px;
+    }
+    .cover-place {
+      font-family: Montserrat, sans-serif;
+      font-weight: 500;
+      font-size: 13px;
+      letter-spacing: 0;
+      color: var(--arena);
+      margin-top: 3px;
+      text-transform: none;
+    }
+    .cover-copy .accent {
+      width: 28px;
+      height: 2px;
+      margin-top: 12px;
+      background: var(--arena);
+    }
+    .cover-copy h1 {
+      font-family: Montserrat, sans-serif;
+      font-weight: 500;
+      font-size: 48px;
+      line-height: 1;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blanco);
+    }
+    .cover-meta {
+      display: flex;
+      align-items: flex-end;
+      margin-top: 20px;
+      gap: 0;
+    }
+    .cover-partner {
+      margin-top: 16px;
+      padding: 12px 0 0;
+      border-top: 0.75px solid rgba(248,247,244,0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      gap: 17px;
+    }
+    .cover-partner-lbl {
+      font-family: Montserrat, sans-serif;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: rgba(248,247,244,0.5);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+    .cover-partner-logos {
+      display: flex;
+      align-items: center;
+      gap: 37px;
+      min-width: 0;
+    }
+    .cover-partner img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: none !important;
+      flex-shrink: 0;
+    }
+    .cover-partner img.cover-gyd { height: 32px; }
+    .cover-partner img.cover-daimar { height: 30px; }
+    .cover-meta > div {
+      padding: 0 26px;
+      border-left: 0.75px solid rgba(248,247,244,0.18);
+    }
+    .cover-meta > div:first-child {
+      padding-left: 0;
+      border-left: none;
+      flex: 1.35 1 0;
+      min-width: 0;
+    }
+    .cover-meta > div:not(:first-child) {
+      flex: 0 0 auto;
+    }
+    /* centra la info con las letras del logo (las hojas sobresalen arriba) */
+    .cover-meta--logo > div:not(:first-child) { position: relative; top: -2px; padding: 0 20px; }
+    .cover-meta--logo > div:last-child { padding-right: 0; }
+    .cm-val {
+      font-family: Montserrat, sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0;
+      color: #F8F7F4;
+      line-height: 1.25;
+    }
+    .cover-meta > div:not(:first-child) .cm-val {
+      font-family: "M PLUS U", sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+    }
+    .cm-lbl {
+      font-family: Montserrat, sans-serif;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: rgba(248,247,244,0.7);
+      margin-top: 5px;
+    }
+
+    /* ══════════════════════════════════════
+       2. PROJECT
+       ══════════════════════════════════════ */
+    .proj-page {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 20px;
+      padding: 20px var(--mg) 16px;
+    }
+    .proj-top,
+    .proj-bot {
+      min-height: 0;
+      display: grid;
+      gap: 22px;
+      align-items: center;
+    }
+    .proj-top { grid-template-columns: 0.84fr 1.16fr; }
+    .proj-bot { grid-template-columns: 1.16fr 0.84fr; }
+    .proj-intro .serif-title { font-size: 36px; }
+    .proj-intro .body { margin-top: 16px; }
+    .proj-photo {
+      height: 100%;
+      min-height: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .proj-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .proj-photo--fachada-cerca img { object-position: center 55%; }
+    .proj-photo--fachada img {
+      object-fit: cover;
+      object-position: 50% 74%;
+      transform: scale(1.27);
+      transform-origin: 50% 74%;
+      background: #1c1b19;
+    }
+    .proj-photo--hall img { object-position: center 52%; }
+    .amen-line {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .amen-line span {
+      font-size: 14.5px;
+      line-height: 1.45;
+      letter-spacing: 0.01em;
+      color: var(--tierra);
+      position: relative;
+      padding-left: 16px;
+    }
+    .amen-line span::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--arena);
+    }
+
+    /* ══════════════════════════════════════
+       3. LOCATION
+       ══════════════════════════════════════ */
+    .page--loc { background: #161512; }
+    .page--loc .ph,
+    .page--loc .pf { position: relative; z-index: 2; }
+    .page--loc .ph { border-bottom-color: transparent; background: transparent; }
+    .loc-page {
+      flex: 1; min-height: 0;
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+    }
+    /* La aérea ocupa solo el campo sobre el mapa, para que el edificio no quede tapado. */
+    .loc-hero {
+      position: relative;
+      flex: 1 1 auto;
+      min-height: 0;
+      margin-top: calc(var(--header-h) * -1);
+      padding-top: var(--header-h);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .loc-shot {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .loc-hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      z-index: 0;
+    }
+    /* El velo oscuro está incorporado en la imagen (imagen_aerea_dia_brillo_velo.jpg).
+       Los degradados y máscaras CSS se ven como bloques en los visores de PDF del celular. */
+    .loc-copy {
+      position: relative;
+      z-index: 4;
+      padding: 10px var(--mg) 0;
+    }
+    .loc-copy .serif-title { font-size: 34px; color: var(--blanco); }
+    .loc-lead {
+      margin-top: 12px; font-size: 14.5px; line-height: 1.55;
+      color: rgba(248,247,244,0.96); max-width: 36em;
+    }
+    .loc-facts {
+      position: relative;
+      z-index: 4;
+      align-content: start;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 36px;
+      margin: 22px var(--mg) 22px;
+      max-width: 78%;
+    }
+    .loc-fact {
+      font-family: Montserrat, sans-serif;
+      padding: 0;
+      min-width: 0;
+    }
+    .loc-fact .n {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--arena);
+    }
+    .loc-fact .t {
+      margin-top: 6px;
+      font-size: 12.5px;
+      font-weight: 400;
+      line-height: 1.4;
+      color: rgba(248,247,244,0.96);
+    }
+    .loc-map-frame {
+      flex: 0 0 auto;
+      margin: 0;
+      line-height: 0;
+      overflow: hidden;
+      border-radius: 0;
+    }
+    .loc-map-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0;
+    }
+    .callout {
+      position: absolute; z-index: 2;
+      background: rgba(26,26,24,0.92);
+      border: 0.75px solid rgba(248,247,244,0.16);
+      border-radius: var(--radius);
+      padding: 7px 9px 8px;
+      max-width: 140px;
+      pointer-events: none;
+    }
+    .callout .d {
+      font-size: 8.5px; font-weight: 500; letter-spacing: 0.10em;
+      text-transform: uppercase; color: var(--arena);
+    }
+    .callout .t {
+      font-size: 12px; color: #F8F7F4; margin-top: 2px; line-height: 1.25;
+    }
+    .callout--park { left: 22%; top: 62%; }
+    .callout--cabildo { right: 8%; top: 28%; }
+    .loc-map-cap {
+      position: absolute;
+      left: var(--mg);
+      bottom: 12px;
+      z-index: 2;
+      padding: 0;
+      font-size: 10px; letter-spacing: 0.10em; text-transform: uppercase;
+      color: rgba(248,247,244,0.72);
+    }
+
+    /* ══════════════════════════════════════
+       4. UNITS OVERVIEW
+       ══════════════════════════════════════ */
+    .tipo-page {
+      flex: 1; min-height: 0;
+      padding: 24px var(--mg) 28px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .tipo-lower {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 4px;
+      flex: 1;
+      min-height: 0;
+      justify-content: space-evenly;
+    }
+    .tipo-page .mkt-pago {
+      padding: 0;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+    }
+    .tipo-page .mkt-pago-cols { gap: 18px; margin-bottom: 8px; }
+    .pago-wrap .kicker { margin-bottom: 8px; color: var(--ink); }
+    .tipo-page .mkt-pago-cols .n { font-size: 20px; }
+    .tipo-grid {
+      flex: 0 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: auto auto auto auto auto auto;
+      border-top: 0.75px solid var(--line);
+      border-bottom: 0.75px solid var(--line);
+    }
+    .tipo {
+      position: relative;
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 6;
+      padding: 22px 18px 22px 0;
+      border-right: 0.75px solid var(--line);
+      overflow: hidden;
+      min-height: 0;
+    }
+    .tipo:nth-child(2), .tipo:last-child { padding-left: 22px; }
+    .tipo:last-child { border-right: none; padding-right: 0; }
+    .tipo-thumb {
+      position: relative;
+      height: 214px;
+      margin-bottom: 20px;
+      background: var(--lino);
+      border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+    }
+    .tipo-thumb img { max-width: 96%; max-height: 96%; width: auto; height: auto; object-fit: contain; mix-blend-mode: multiply; }
+    .tipo-chip {
+      position: absolute; top: 10px; left: 14px; z-index: 1;
+      font-family: var(--serif); font-size: 22px; font-weight: 700;
+      color: var(--musgo); line-height: 1;
+    }
+    .tipo-letter {
+      display: none;
+      position: absolute; top: 12px; right: -8px;
+      grid-row: 1 / -1;
+      grid-column: 1;
+      font-family: var(--serif); font-weight: 400;
+      font-size: 220px; line-height: 0.7; letter-spacing: -0.08em;
+      color: var(--musgo); opacity: 0.1;
+      pointer-events: none; user-select: none;
+    }
+    .tipo-mark {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 20px; color: var(--musgo); letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .tipo h3 {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 26px; letter-spacing: -0.03em; line-height: 1.05;
+      margin-top: 10px;
+    }
+    .tipo .where {
+      margin-top: 6px; font-size: 12px; color: var(--niebla); letter-spacing: 0.02em;
+    }
+    .tipo-hero { margin-top: 20px; display: flex; align-items: baseline; gap: 6px; }
+    .tipo-hero .n {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 56px; letter-spacing: -0.05em; line-height: 0.9; color: var(--ink);
+    }
+    .tipo-hero .u {
+      font-size: 12px; font-weight: 500; letter-spacing: 0.04em;
+      text-transform: none; color: var(--niebla);
+    }
+    .tipo-split {
+      margin-top: 8px;
+      font-size: 13px;
+      line-height: 1.35;
+      color: var(--tierra);
+    }
+    .tipo-prog {
+      margin: 0;
+      padding-top: 18px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--tierra);
+    }
+    .amen-block {
+      background: transparent;
+      padding: 2px 0 0;
+      border: none;
+      border-radius: 0;
+    }
+    .amen-grid {
+      display: grid; grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px 20px; margin-top: 12px;
+    }
+    .amen-item h4 { font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+    .amen-item p { font-size: 11.5px; line-height: 1.4; color: var(--tierra); }
+
+    .extras-wrap .kicker { margin-bottom: 10px; color: var(--ink); }
+    .extras { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+    .extra {
+      display: flex; align-items: center; gap: 10px;
+      padding: 8px 12px;
+      background: rgba(83, 98, 69, 0.045);
+      border-radius: var(--radius);
+    }
+    .extra svg {
+      width: 18px; height: 18px; flex-shrink: 0;
+      color: var(--musgo);
+    }
+    .extra .l {
+      font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--ink);
+    }
+
+    /* Tipologías en filas: plano grande sin fondo + datos */
+    .tipo-grid { grid-template-columns: 1fr; grid-template-rows: none; }
+    .tipo {
+      grid-template-columns: minmax(200px, 0.78fr) minmax(0, 1.72fr); grid-template-rows: none; grid-row: auto;
+      column-gap: 18px; align-content: center; align-items: center;
+      padding: 6px 0 !important;
+      border-right: none; border-bottom: 0.75px solid var(--line);
+      overflow: visible;
+    }
+    .tipo:last-child { border-bottom: none; }
+    .tipo > * { grid-column: 1; }
+    .tipo > .tipo-thumb { grid-column: 2; grid-row: 1 / span 6; align-self: center; justify-self: end; }
+    .tipo-thumb {
+      height: auto; margin: 0; padding-top: 0; box-sizing: border-box; background: transparent; border-radius: 0; overflow: hidden;
+      justify-content: flex-start; align-items: flex-start;
+      position: relative;
+      width: 100%;
+    }
+    .tipo-thumb img { max-width: 100%; max-height: 100%; mix-blend-mode: multiply; }
+    .tipo-thumb img.axo { mix-blend-mode: normal; position: absolute; max-width: none; max-height: none; }
+    .unit-plan img.axo { mix-blend-mode: normal; position: static; }
+    /* Recorte al dibujo, sin cortar el departamento. */
+    .tipo:nth-child(1) .tipo-thumb { aspect-ratio: 1.365; width: 74%; }
+    .tipo:nth-child(3) .tipo-thumb { width: 80%; }
+    .tipo:nth-child(1) .tipo-thumb img.axo { left: -4.47%; top: -28.74%; width: 111.77%; height: 152.59%; }
+    .tipo:nth-child(2) .tipo-thumb { aspect-ratio: 2.542; width: 86%; }
+    .tipo:nth-child(2) .tipo-thumb img.axo { left: -12.26%; top: -36.85%; width: 122.15%; height: 155.28%; }
+    .tipo:nth-child(3) .tipo-thumb { aspect-ratio: 1.74; }
+    .tipo:nth-child(3) .tipo-thumb img.axo { left: -14.24%; top: -65.52%; width: 131.81%; height: 229.36%; }
+    .tipo-chip { top: 0; left: 0; }
+    .tipo h3 { margin-top: 0; font-size: 22px; white-space: nowrap; }
+    .tipo .where { margin-top: 4px; }
+    .tipo-hero { margin-top: 10px; }
+    .tipo-hero .n { font-size: 48px; }
+    .tipo-split { margin-top: 6px; font-size: 12.5px; }
+    .tipo-prog { padding-top: 10px; font-size: 12.5px; }
+    .tipo .tipo-split, .tipo .tipo-prog { max-width: 21em; }
+
+
+    /* ══════════════════════════════════════
+       5–7. ARCHITECTURAL PLANS
+       ══════════════════════════════════════ */
+    .corte-page {
+      flex: 1; min-height: 0;
+      display: flex; flex-direction: column;
+      padding-bottom: 14px;
+    }
+    .corte-head { padding: 16px var(--mg) 10px; }
+    .corte-head .serif-title { font-size: 32px; color: var(--blanco); margin-top: 8px; }
+    .corte-head .accent { margin-top: 12px; }
+    .corte-frame { position: relative; width: 100%; }
+    .corte-tint {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .corte-tint i {
+      position: absolute;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+    /* Misma familia que planta tipo: C azul, A verde. El monoambiente no aparece en este corte. */
+    .corte-tint .c2 { background: rgba(176, 198, 220, 0.55); }
+    .corte-tint .c3 { background: rgba(186, 204, 176, 0.58); }
+    .corte-tint .f1 { top: 28.2%; height: 11.2%; }
+    .corte-tint .f2 { top: 42.4%; height: 11.6%; }
+    .corte-tint .f3 { top: 56.6%; height: 10.6%; }
+    .corte-tint .f4 { top: 70%; height: 10.8%; }
+    .corte-tint .side-l { left: 9.6%; width: 33.2%; }
+    .corte-tint .side-r { left: 61.2%; width: 23.6%; }
+    .corte-plan {
+      margin: 0 calc(var(--mg) + 40px);
+      padding: 12px 14px;
+      background: var(--lino);
+      border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .corte-plan img { width: 100%; height: auto; display: block; mix-blend-mode: multiply; }
+    .corte-photo {
+      flex: 1;
+      min-height: 0;
+      height: auto;
+      margin: 10px var(--mg) 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .corte-photo img {
+      height: 100%;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      object-position: center;
+      border-radius: var(--radius);
+      display: block;
+    }
+
+    /* ─── Planos (páginas verticales) ─── */
+    .fp {
+      flex: 1; min-height: 0;
+      display: grid; grid-template-columns: 266px 1fr;
+      gap: 26px;
+      padding: 28px var(--mg) 30px;
+    }
+    .fp-aside { display: flex; flex-direction: column; gap: 22px; min-height: 0; }
+    .fp-copy .serif-title { font-size: 32px; color: var(--blanco); margin-top: 8px; }
+    .fp-copy .body { margin-top: 16px; font-size: 13px; line-height: 1.55; color: rgba(248,247,244,0.66); }
+    .fp-photo { flex: 1 1 176px; min-height: 176px; border-radius: var(--radius); overflow: hidden; }
+    .fp-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .fp-photo--hall img { object-position: center 46%; }
+    .fp-photo--cochera img { object-position: 58% 62%; }
+    .fp-photo--living img { object-position: 18% center; }
+    .fp-photo--terraza img { object-position: 68% 70%; }
+    .fp-refs { margin-top: auto; }
+    .fp-refs > .kicker { margin-bottom: 10px; }
+    .fp-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px 12px; }
+    .fp-list--2 { grid-template-columns: 1fr 1fr; }
+    .fp-list li { display: grid; grid-template-columns: 18px 1fr; gap: 4px; font-size: 11px; line-height: 1.3; color: rgba(248,247,244,0.72); }
+    .fp-list li b { font-family: var(--serif); font-weight: 400; color: var(--arena); font-size: 12px; }
+    .fp-list--note { margin-top: 16px; padding-top: 14px; border-top: 0.75px solid var(--line-dark); }
+    .fp-sup .row { display: flex; justify-content: space-between; align-items: baseline; padding: 9px 0; border-top: 0.75px solid var(--line-dark); }
+    .fp-sup .row:first-child { border-top: none; padding-top: 0; }
+    .fp-sup .k { font-size: 12px; color: rgba(248,247,244,0.72); }
+    .fp-sup .n { font-family: var(--serif); font-size: 22px; letter-spacing: -0.02em; color: var(--blanco); }
+    .fp-plan {
+      min-height: 0; background: var(--lino); border-radius: var(--radius);
+      padding: 22px 20px; display: flex; align-items: center; justify-content: center; overflow: hidden;
+    }
+    .fp-plan img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; mix-blend-mode: multiply; }
+    .fp-plan--tipo img { mix-blend-mode: normal; }
+    .fp.fp--tipo {
+      grid-template-columns: 172px minmax(0, 1fr);
+      align-items: start;
+      gap: 8px;
+      padding: 18px var(--mg) 14px;
+    }
+    .fp--tipo .fp-copy .serif-title { font-size: 30px; }
+    .fp--tipo .fp-copy .body { margin-top: 12px; font-size: 12.5px; }
+    .fp--tipo .fp-aside { justify-content: flex-start; gap: 34px; }
+    .fp--tipo .fp-refs { margin-top: 0; }
+    .fp--tipo .fp-sup { border-bottom: 0.75px solid var(--line-dark); }
+    .fp--tipo .fp-sup .row { padding: 14px 0; border-top: 0.75px solid var(--line-dark); flex-direction: column; align-items: flex-start; gap: 5px; }
+    .fp--tipo .fp-sup .row:first-child { border-top: 0.75px solid var(--line-dark); padding-top: 14px; }
+    .fp--tipo .fp-sup .k { font-size: 11px; white-space: nowrap; }
+    .fp--tipo .fp-sup .n { font-size: 30px; line-height: 1; white-space: nowrap; }
+    .fp--tipo .fp-note-k { margin-top: 26px; margin-bottom: 10px; }
+    .fp--tipo .fp-list--note { margin-top: 0; padding-top: 0; border-top: none; }
+    .fp--tipo .fp-list li {
+      grid-template-columns: 22px 1fr;
+      font-size: 12px;
+      color: rgba(248,247,244,0.58);
+    }
+    .fp--tipo .fp-list li b { font-size: 16px; }
+    .fp--tipo .fp-plan {
+      height: auto;
+      padding: 0;
+      background: transparent;
+      align-self: start;
+      align-items: flex-start;
+      justify-content: flex-start;
+    }
+    .fp--tipo .fp-plan img {
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 880px;
+      border-radius: var(--radius);
+    }
+    .tz {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 220px;
+      grid-template-rows: auto auto minmax(0, 1fr);
+      column-gap: 24px;
+      row-gap: 16px;
+      padding: 20px var(--mg) 22px;
+    }
+    .tz-copy { grid-column: 1; grid-row: 1; }
+    .tz-copy .serif-title { font-size: 36px; color: var(--blanco); margin-top: 6px; }
+    .tz-copy .accent { margin-top: 12px; }
+    .tz-copy .body {
+      margin-top: 12px;
+      max-width: 24em;
+      font-size: 14px;
+      line-height: 1.5;
+      color: rgba(248, 247, 244, 0.68);
+    }
+    .tz-photo {
+      grid-column: 1;
+      grid-row: 3;
+      min-height: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .tz-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 40% 92%;
+      transform: scale(1.12);
+      transform-origin: 40% 92%;
+      display: block;
+    }
+    .tz-areas {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      column-gap: 24px;
+      padding-bottom: 14px;
+      border-bottom: 0.75px solid rgba(248, 247, 244, 0.28);
+    }
+    .tz-areas div {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .tz-areas span {
+      font-size: 11px;
+      letter-spacing: 0.02em;
+      color: rgba(248, 247, 244, 0.62);
+    }
+    .tz-areas b {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 34px;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      color: var(--blanco);
+      white-space: nowrap;
+    }
+    .tz-areas b i {
+      font-style: normal;
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: 0;
+      margin-left: 3px;
+      color: rgba(248, 247, 244, 0.42);
+    }
+    .tz-plan {
+      grid-column: 2;
+      grid-row: 3;
+      min-height: 0;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+    .tz-plan-frame {
+      height: 100%;
+      max-width: 100%;
+      aspect-ratio: 1053 / 2596;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #f4e6db;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tz-plan-frame img {
+      width: 93.5%;
+      height: 93.5%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Planta baja, hoja 1: texto y renders. */
+    .pb-intro {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 20px var(--mg) 16px;
+    }
+    .pb-intro .serif-title { font-size: 34px; color: var(--blanco); margin-top: 6px; }
+    .pb-intro .accent { margin-top: 12px; }
+    .pb-intro .body {
+      margin-top: 14px;
+      max-width: 36em;
+      font-size: 14px;
+      line-height: 1.5;
+      color: rgba(248, 247, 244, 0.7);
+    }
+    .pb-shots {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-rows: 1.38fr 0.62fr;
+      gap: 16px;
+    }
+    .pb-shot {
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .pb-shot figcaption {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--arena);
+    }
+    .pb-frame {
+      flex: 1;
+      min-height: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .pb-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pb-shot--sum img { object-position: center 68%; object-fit: cover; }
+    .pb-shot--cochera img { object-position: center 58%; }
+
+    /* Planta baja, hoja 2: plano completo y referencias. */
+    .pb-sheet {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 16px;
+      padding: 18px var(--mg) 16px;
+    }
+    .pb-sheet-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-shrink: 0; }
+    .pb-sheet .serif-title { font-size: 30px; color: var(--blanco); margin-top: 4px; }
+    .pb-sheet .accent { margin-top: 10px; }
+    .pb-sheet-body {
+      flex: 1 1 auto;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 232px;
+      column-gap: 28px;
+      align-items: stretch;
+    }
+    .pb-sheet .fp-plan { height: 100%; padding: 0; }
+    .pb-sheet .fp-plan--pb {
+      padding: 0;
+      background: transparent;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .pb-sheet .fp-plan--pb img {
+      width: auto;
+      height: 90%;
+      max-width: 100%;
+      max-height: 90%;
+      object-fit: contain;
+      object-position: top center;
+      mix-blend-mode: normal;
+      border-radius: 4px;
+    }
+    .pb-park {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .pb-park figcaption {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--arena);
+    }
+    .pb-park .pb-frame { height: 248px; flex: none; }
+    .pb-park img { object-position: center 58%; }
+    .pb-shots--hall { grid-template-rows: 1fr 1fr; }
+    .pb-side {
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 22px;
+    }
+    .pb-sheet .fp-refs { margin-top: 0; align-self: start; min-height: 0; }
+    .pb-sheet .pb-refs {
+      list-style: none;
+      margin: 0;
+      padding: 1px 0 0;
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 20px;
+    }
+    .pb-sheet .pb-refs li {
+      display: grid;
+      grid-template-columns: 26px minmax(0, 1fr);
+      column-gap: 10px;
+      align-items: baseline;
+      font-size: 12.5px;
+      line-height: 1.3;
+      color: rgba(248, 247, 244, 0.9);
+    }
+    .pb-sheet .pb-refs li b {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      color: var(--arena);
+    }
+    .fp-group { padding: 12px 0 14px; border-top: 0.75px solid var(--line-dark); }
+    .fp-group:first-child { border-top: none; padding-top: 0; }
+    .fp-group-t { font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--arena); margin-bottom: 9px; }
+    .pb-sheet .fp-list { gap: 7px; }
+    .pb-sheet .fp-refs > .kicker { margin-bottom: 14px; }
+    .pb-sheet .fp-list--2 { column-gap: 22px; row-gap: 9px; }
+    .pb-sheet .fp-list li { grid-template-columns: 1fr; font-size: 13px; line-height: 1.3; color: rgba(248,247,244,0.82); }
+    .pb-sheet .fp-group-t { font-size: 10.5px; margin-bottom: 11px; }
+    .pb-sheet .fp-group { padding: 16px 0 18px; }
+    .pb-sheet .fp-group:first-child { padding-top: 0; }
+    .pb-sheet .fp-list { gap: 9px; }
+    .fp-group-p { margin: 0; font-size: 13px; line-height: 1.55; color: rgba(248,247,244,0.82); }
+    .fp-group--minor .fp-group-p { font-size: 12px; line-height: 1.5; color: rgba(248,247,244,0.62); }
+    .pb-sheet .fp-group { padding: 13px 0 14px; }
+
+    /* ─── Memoria descriptiva ─── */
+    .page--mem .ph--dark,
+    .page--mem .pf--dark {
+      border-color: rgba(196, 169, 125, 0.42);
+    }
+    .mem {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      padding: 22px var(--mg) 16px;
+    }
+    .mem-head .serif-title {
+      font-size: 34px;
+      color: var(--blanco);
+      margin-top: 6px;
+    }
+    .mem-head .accent { margin-top: 12px; }
+    .mem-lead {
+      margin-top: 18px;
+      max-width: 42em;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: rgba(248, 247, 244, 0.84);
+    }
+    .mem-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      column-gap: 44px;
+      margin-top: 30px;
+      align-content: start;
+    }
+    .mem-col {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .mem-sec {
+      padding: 22px 0 18px;
+      border-top: 1px solid rgba(196, 169, 125, 0.42);
+    }
+    .mem-col .mem-sec:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+    .mem-n {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--arena);
+    }
+    .mem-t {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 20px;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      color: var(--blanco);
+      margin-top: 5px;
+    }
+    .mem-rule {
+      width: 28px;
+      height: 1px;
+      background: var(--arena);
+      margin: 10px 0;
+    }
+    .mem-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 11px;
+    }
+    .mem-list li {
+      margin: 0;
+      padding: 0;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: rgba(248, 247, 244, 0.8);
+    }
+    .mem-note {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: none;
+      font-size: 10.5px;
+      line-height: 1.45;
+      font-style: italic;
+      color: rgba(209, 199, 186, 0.62);
+    }
+
+    /* ─── Forma de pago ─── */
+    .pay { flex: 1; min-height: 0; padding: 34px var(--mg) 30px; display: flex; flex-direction: column; gap: 28px; }
+    .pay-head .serif-title { font-size: 36px; margin-top: 8px; max-width: 12em; }
+    .pay-head .body { margin-top: 16px; }
+    .pay-split { display: grid; grid-template-columns: 30fr 70fr; gap: 10px; }
+    .pay-split > div { border-radius: var(--radius); padding: 26px 24px 24px; min-height: 190px; display: flex; flex-direction: column; }
+    .pay-30 { background: var(--musgo); color: var(--blanco); }
+    .pay-70 { background: var(--suelo); color: var(--ink); }
+    .pay-split .pct { font-family: var(--serif); font-size: 64px; letter-spacing: -0.05em; line-height: 0.9; }
+    .pay-split .t { margin-top: auto; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+    .pay-split p { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; opacity: 0.8; }
+    .pay-steps { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 0.75px solid var(--line); }
+    .pay-steps > div { padding: 18px 20px 0 0; }
+    .pay-steps > div + div { padding-left: 20px; border-left: 0.75px solid var(--line); }
+    .pay-steps .k { font-family: var(--serif); font-size: 18px; color: var(--musgo); }
+    .pay-steps .t { margin-top: 8px; font-family: var(--serif); font-size: 22px; letter-spacing: -0.02em; }
+    .pay-steps p { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--tierra); }
+    .pay-photo { flex: 1; min-height: 210px; border-radius: var(--radius); overflow: hidden; }
+    .pay-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 48%; display: block; }
+    .pay-photo--empty {
+      border: 0.75px dashed rgba(95, 70, 50, 0.4);
+      background: rgba(95, 70, 50, 0.04);
+    }
+
+    /* ══════════════════════════════════════
+       8–10. TYPOLOGY TEMPLATE
+       ══════════════════════════════════════ */
+    .unit-page {
+      flex: 1; min-height: 0;
+      padding: 14px var(--mg) 10px;
+      display: grid;
+      grid-template-rows: auto auto minmax(0, 0.92fr) minmax(0, 1.05fr);
+      gap: 14px 10px;
+    }
+    .unit-head h2 {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 30px; letter-spacing: 0.02em; line-height: 1.05;
+      margin-top: 4px;
+    }
+    .unit-head .accent { margin-top: 12px; }
+    .unit-spec {
+      display: grid;
+      grid-template-columns: 36fr 28fr 36fr;
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+    }
+    .unit-metrics,
+    .unit-meta {
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: subgrid;
+    }
+    .um {
+      padding: 8px 18px 8px;
+      min-width: 0;
+    }
+    .um:nth-child(1),
+    .um:nth-child(2) {
+      box-shadow: 1px 0 0 rgba(133, 96, 64, 0.08);
+    }
+    .um-val {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 38px;
+      letter-spacing: -0.045em;
+      line-height: 0.95;
+      color: var(--ink);
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+    .um-val span {
+      font-family: var(--serif);
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--niebla);
+      line-height: 1;
+    }
+    .um.is-total .um-val { color: var(--musgo); }
+    .um.is-total .um-val span { color: rgba(83, 98, 69, 0.55); }
+    .um-lbl {
+      margin-top: 7px;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--niebla);
+    }
+    .unit-meta {
+      box-shadow: 0 -1px 0 rgba(133, 96, 64, 0.08);
+    }
+    .unit-prog {
+      grid-column: 1 / 3;
+      padding: 11px 20px 13px;
+      min-width: 0;
+      box-shadow: 1px 0 0 rgba(133, 96, 64, 0.08);
+    }
+    .unit-stock {
+      grid-column: 3;
+      padding: 11px 20px 13px;
+      min-width: 0;
+    }
+    .ub-l {
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--niebla);
+      margin-bottom: 5px;
+    }
+    .ub-t {
+      font-size: 13.5px;
+      line-height: 1.4;
+      font-weight: 400;
+      color: var(--tierra);
+    }
+    .unit-stock .ub-t { color: var(--ink); letter-spacing: 0.02em; }
+    .unit-plan, .unit-render {
+      min-height: 0; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .unit-plan img, .unit-render img {
+      width: 100%; height: 100%;
+      object-fit: contain; object-position: center;
+      min-height: 0;
+    }
+    .unit-plan img { mix-blend-mode: multiply; }
+    .unit-render--photo img {
+      width: auto;
+      height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+      object-position: center;
+      border-radius: var(--radius);
+    }
+    .unit-render--mesa { overflow: hidden; border-radius: var(--radius); }
+    .unit-render--mesa img {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+      object-position: 64% 48%;
+      transform: scale(1.1);
+      transform-origin: 64% 48%;
+    }
+    .unit-prog, .unit-stock { min-height: 74px; }
+    /* Fichas A, B y C: plano flexible + render de altura fija. */
+    .unit-page, .unit-page--b, .unit-page--c {
+      grid-template-rows: auto auto minmax(0, 1fr) 270px;
+    }
+    .unit-page .unit-plan { padding: 0 18px 8px; }
+    .unit-page:not(.unit-page--b):not(.unit-page--c) {
+      grid-template-rows: auto auto minmax(0, 1fr) 190px;
+    }
+    .unit-page:not(.unit-page--b):not(.unit-page--c) .unit-plan {
+      align-items: flex-start;
+      justify-content: center;
+      padding: 0 8px 16px;
+    }
+    .unit-page:not(.unit-page--b):not(.unit-page--c) .unit-plan img.axo {
+      width: auto;
+      height: 100%;
+      max-width: 100%;
+      max-height: none;
+      aspect-ratio: 1.12;
+      object-fit: cover;
+      object-position: 46% 53%;
+      transform: none;
+    }
+    .unit-page--b .unit-plan img.axo { transform: scale(1.3); }
+    .unit-page--c .unit-plan img.axo { transform: scale(1.4); }
+    .unit-page--b .unit-plan {
+      align-items: center;
+      justify-content: center;
+      margin-top: 0;
+      overflow: hidden;
+      padding: 0 8px 4px;
+    }
+    .unit-page--b .unit-plan img {
+      width: auto;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      object-position: center;
+      margin-left: 0;
+    }
+    .unit-page--b .unit-render--photo {
+      padding: 2px 0 0;
+    }
+    .unit-page--b {
+      grid-template-rows: auto auto minmax(0, 1fr) 340px;
+    }
+    .unit-page--b .unit-plan { overflow: hidden; }
+    .unit-page--b .unit-render--photo img {
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      object-fit: cover;
+      object-position: center 48%;
+      border-radius: var(--radius);
+    }
+    .unit-page:not(.unit-page--b) .unit-plan,
+    .unit-page--c .unit-plan {
+      border-radius: var(--radius);
+    }
+    .unit-page:not(.unit-page--b) .unit-plan img,
+    .unit-page--c .unit-plan img {
+      border-radius: var(--radius);
+    }
+    .unit-page--c {
+      grid-template-rows: auto auto minmax(0, 1fr) auto;
+    }
+    .unit-page--c .unit-plan img {
+      width: auto;
+      height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+    .unit-page--c .unit-render--photo {
+      padding: 2px 0 0;
+    }
+    .unit-page--c .unit-render--photo img {
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      object-fit: cover;
+      object-position: center 42%;
+      border-radius: var(--radius);
+    }
+
+
+    /* ─── Correcciones finales ─── */
+    .pf-legal {
+      position: absolute; left: 50%; transform: translateX(-50%);
+      font-size: 7.5px !important; font-weight: 400 !important;
+      letter-spacing: 0.02em !important; text-transform: none !important;
+      white-space: nowrap; color: rgba(95, 70, 50, 0.78) !important;
+    }
+    .pf--dark .pf-legal { color: rgba(248, 247, 244, 0.62) !important; }
+    .cover-gyd-wrap { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+    .cover-gyd-role {
+      font-size: 8px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--arena); line-height: 1;
+    }
+    .loc-fact { position: relative; }
+    .tipo-page { padding-bottom: 50px; gap: 14px; }
+    .tipo-thumb { height: auto; padding-top: 0; }
+    .tipo { padding: 12px 0 !important; }
+    .pb-sheet .pb-note {
+      margin: 0;
+      margin-top: auto;
+      padding-top: 12px; border-top: 0.75px solid var(--line-dark);
+      font-size: 10.5px; line-height: 1.45;
+      color: rgba(248,247,244,0.62); font-style: italic;
+    }
+
+    /* ══════════════════════════════════════
+       11. PRICE LIST
+       ══════════════════════════════════════ */
+    .price-page {
+      flex: 1; min-height: 0;
+      padding: 22px var(--mg) 10px;
+      display: flex; flex-direction: column;
+    }
+    .facts {
+      display: grid;
+      grid-template-columns: 0.85fr 1.75fr 0.95fr 0.95fr;
+      border: 0.5px solid rgba(133, 96, 64, 0.12);
+      background: var(--blanco);
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .fact {
+      padding: 10px 21px 11px;
+      border-right: 0.5px solid rgba(133, 96, 64, 0.1);
+    }
+    .fact:last-child { border-right: none; }
+    .fact.is-hero { padding-left: 22px; padding-right: 22px; }
+    .fact .l {
+      font-size: 9px; font-weight: 500; letter-spacing: 0.10em;
+      text-transform: uppercase; color: var(--niebla); margin-bottom: 6px;
+    }
+    .fact .n {
+      font-family: var(--serif); font-weight: 400; font-size: 20px;
+      letter-spacing: -0.03em; line-height: 1;
+      white-space: nowrap; color: var(--ink);
+    }
+    .fact.is-hero .n {
+      font-size: 28px;
+      color: color-mix(in srgb, var(--musgo) 86%, var(--ink) 14%);
+      display: flex;
+      align-items: baseline;
+      gap: 1px;
+    }
+    .fact.is-hero .n span {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: rgba(83, 98, 69, 0.5);
+      transform: translateY(1.5px);
+    }
+
+    .price-page .accent { width: 28px; height: 2px; margin-top: 12px; }
+
+    .plist-wrap {
+      margin-top: 22px;
+      background: var(--blanco);
+      border-radius: var(--radius);
+      padding: 4px 16px 6px;
+    }
+    .plist { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    .plist col.piso { width: 48px; }
+    .plist col.unidad { width: 18%; }
+    .plist col.amen { width: 12%; }
+    .plist col.precio { width: 13%; }
+    .plist col.rate { width: 11%; }
+    .plist thead th {
+      font-size: 10px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--tierra); text-align: left; padding: 10px 8px 9px 0;
+      border-bottom: 0.5px solid rgba(133, 96, 64, 0.18);
+      white-space: nowrap;
+    }
+    .plist thead th .th-usd {
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: rgba(110, 111, 104, 0.7);
+    }
+    .plist thead th:first-child { padding-left: 4px; }
+    .plist thead th.num { text-align: right; padding-right: 0; padding-left: 10px; letter-spacing: 0.05em; }
+    .plist thead th.amen {
+      white-space: normal; line-height: 1.2; letter-spacing: 0.03em;
+      padding-top: 8px; padding-bottom: 8px;
+    }
+    .plist thead th:last-child { padding-right: 12px; }
+    .plist td {
+      padding: 8px 12px 8px 0;
+      border-bottom: 0.5px solid rgba(133, 96, 64, 0.07);
+      font-size: 14px; color: var(--tierra); vertical-align: middle;
+    }
+    .plist td:has(.uname) { padding-left: 0; }
+    .plist td.num {
+      text-align: right; font-family: var(--serif); font-weight: 400;
+      font-size: 15px; color: var(--ink); letter-spacing: 0; white-space: nowrap;
+      padding-left: 8px; padding-right: 0;
+      font-variant-numeric: tabular-nums lining-nums;
+      font-feature-settings: "tnum" 1, "lnum" 1;
+    }
+    .plist td:last-child { padding-right: 12px; }
+    .plist td.num.price { color: color-mix(in srgb, var(--musgo) 86%, var(--ink) 14%); font-size: 16.5px; font-weight: 500; }
+    .plist td.num.hi { color: var(--ink); font-size: 14px; font-weight: 400; }
+    .plist td.num.area {
+      color: var(--niebla); font-size: 14px; font-weight: 400;
+    }
+    .plist td.num.rate {
+      color: var(--tierra); font-size: 14px; font-weight: 400;
+    }
+    .plist .floor-cell {
+      padding-left: 4px;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.02em;
+      text-transform: none; color: rgba(95, 70, 50, 0.72);
+      vertical-align: middle;
+    }
+    .plist .uname { font-weight: 600; color: var(--ink); display: block; line-height: 1.2; font-size: 13.5px; white-space: nowrap; }
+    .plist .usub { font-size: 10.5px; color: rgba(110, 111, 104, 0.62); font-weight: 400; display: block; margin-top: 2px; }
+    .plist tbody tr:last-child td { border-bottom: none; }
+    .plist tbody tr.floor-break td {
+      border-top: 1.5px solid rgba(95, 70, 50, 0.55);
+      padding-top: 13px;
+    }
+    .price-foot {
+      margin-top: auto;
+      background: var(--blanco);
+      border-radius: var(--radius);
+      padding: 16px 18px 14px;
+    }
+    .plist-note {
+      font-size: 10.5px; line-height: 1.55; color: #4C4D47;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 0.5px solid rgba(133, 96, 64, 0.12);
+      max-width: none;
+    }
+    .costo-box {
+      background: transparent;
+      border: none;
+      padding: 0;
+      border-radius: 0;
+    }
+    .costo-box .kicker { margin-bottom: 6px; color: var(--niebla); }
+    .costo-box .costo-lead {
+      font-size: 13.5px; line-height: 1.4; color: var(--ink); font-weight: 400;
+    }
+    .costo-box .costo-note {
+      margin-top: 6px;
+      font-size: 10.5px; line-height: 1.5; color: rgba(110, 111, 104, 0.7);
+    }
+    .price-page .plist td { padding-top: 4.5px; padding-bottom: 4.5px; }
+    .price-page .plist thead th { padding-top: 8px; padding-bottom: 7px; }
+    .price-page .plist-wrap { margin-top: 14px; }
+    .price-pay { margin-top: 12px; }
+    .price-pay .pay-split > div { min-height: 0; padding: 13px 18px 11px; }
+    .price-pay .pay-split .pct { font-size: 38px; }
+    .price-pay .pay-70 { background: var(--blanco); }
+    .price-pay .pay-split p { opacity: 0.9; }
+    .price-pay .pay-steps { margin-top: 10px; }
+    .price-pay .pay-steps > div { padding-top: 9px; }
+    .price-pay .pay-steps .t { font-size: 18px; }
+    .price-pay .plist-note { margin-top: 8px; padding-top: 8px; }
+
+    /* ══════════════════════════════════════
+       11. MERCADO
+       ══════════════════════════════════════ */
+    .mkt-page {
+      flex: 1; min-height: 0; min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
+      padding: 22px var(--mg) 16px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .mkt-hero { max-width: 36em; }
+    .mkt-gap {
+      margin-top: 10px;
+      background: var(--ink); color: var(--blanco);
+      border-radius: var(--radius);
+      padding: 26px 28px 24px;
+    }
+    .mkt-gap-h { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+    .mkt-gap-h .k {
+      font-size: 10px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--arena);
+    }
+    .mkt-gap-h .t { font-size: 12px; color: rgba(248,247,244,0.6); }
+    .mkt-gap-cols { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 18px; }
+    .mkt-gap-c { padding: 0 20px; border-left: 0.75px solid rgba(248,247,244,0.14); }
+    .mkt-gap-c:first-child { padding-left: 0; border-left: none; }
+    .mkt-gap-c .big {
+      font-family: var(--serif); font-weight: 400; font-size: 58px;
+      letter-spacing: -0.045em; line-height: 1; color: var(--arena);
+    }
+    .mkt-gap-c .l {
+      margin-top: 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    .mkt-gap-c .s { margin-top: 5px; font-size: 12px; color: rgba(248,247,244,0.62); }
+    .mkt-gap-foot {
+      margin-top: 20px; padding-top: 14px; border-top: 0.75px solid rgba(248,247,244,0.14);
+      font-size: 12.5px; line-height: 1.5; color: rgba(248,247,244,0.78);
+    }
+    .mkt-pago {
+      background: var(--blanco);
+      border: 0.75px solid var(--line);
+      padding: 14px 16px 14px;
+      border-radius: var(--radius);
+    }
+    .mkt-pago .serif-title { font-size: 22px; margin: 6px 0 14px; }
+    .mkt-pago-cols {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+      margin-bottom: 14px;
+    }
+    .mkt-pago-cols .n {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 22px; letter-spacing: -0.03em; line-height: 1.15;
+    }
+    .mkt-pago-cols p {
+      margin-top: 6px; font-size: 12.5px; line-height: 1.45; color: var(--tierra);
+    }
+    .pago-bar--light .pago-30 { font-size: 10.5px; }
+    .pago-bar--light .pago-70 {
+      background: var(--suelo);
+      color: var(--tierra);
+      font-size: 10.5px;
+    }
+    .ladder { display: flex; flex-direction: column; gap: 12px; }
+    .lad-row .lad-top {
+      display: flex; justify-content: space-between; align-items: baseline;
+      margin-bottom: 6px; gap: 12px;
+    }
+    .lad-row .lad-name { font-size: 12.5px; font-weight: 500; color: var(--tierra); }
+    .lad-row .lad-val {
+      font-family: var(--serif); font-weight: 300; font-size: 18px;
+      letter-spacing: -0.02em; white-space: nowrap;
+    }
+    .lad-track { height: 8px; background: rgba(132,96,64,0.12); position: relative; }
+    .lad-fill { display: block; position: absolute; inset: 0 auto 0 0; height: 100%; background: var(--musgo); }
+    .lad-fill.is-used { background: rgba(83,98,69,0.35); }
+    .lad-fill.is-t1 { background: var(--tierra); }
+    .lad-fill.is-mkt { background: var(--ink); }
+    .amb-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      flex: 0 0 auto;
+      min-width: 0;
+    }
+    .amb-card {
+      background: transparent;
+      border: none;
+      border-top: 0.75px solid var(--line);
+      padding: 12px 4px 0 0;
+      display: flex; flex-direction: column;
+      min-width: 0;
+      border-radius: 0;
+    }
+    .amb-card .amb-totals {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 0.5px solid rgba(133, 96, 64, 0.12);
+    }
+    .amb-card .amb-h {
+      font-size: 9px; font-weight: 500; letter-spacing: 0.10em;
+      text-transform: uppercase; color: var(--niebla);
+    }
+    .amb-card .amb-name {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 22px; letter-spacing: -0.03em; line-height: 1.1;
+      color: var(--ink);
+    }
+    .mkt-rows { margin-top: 10px; }
+    .mkt-row {
+      display: flex; flex-direction: column; align-items: flex-start;
+      gap: 1px; padding: 6px 0 5px;
+      border-top: 0.75px solid var(--line);
+    }
+    .mkt-row:first-of-type { border-top: none; padding-top: 0; }
+    .mkt-row .k {
+      font-size: 10.5px; font-weight: 500; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--tierra); line-height: 1.3;
+    }
+    .mkt-row .sq {
+      display: block; margin-top: 2px;
+      font-size: 10px; font-weight: 400; letter-spacing: 0; text-transform: none;
+      color: var(--niebla);
+    }
+    .mkt-row .v {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 15px; color: var(--tierra);
+    }
+    .mkt-row.is-ceibo .v { color: var(--musgo); font-weight: 500; font-size: 22px; letter-spacing: -0.03em; }
+    .mkt-row.is-ceibo .k { font-weight: 600; color: var(--ink); }
+    .amb-line {
+      display: grid; grid-template-columns: 72px minmax(0, 1fr) auto;
+      gap: 6px; align-items: center; margin-top: 6px;
+    }
+    .amb-line span { font-size: 10.5px; color: var(--niebla); }
+    .amb-line b {
+      font-family: var(--serif); font-weight: 400; font-size: 12px;
+      text-align: right; color: var(--tierra);
+    }
+    .amb-mini { height: 3px; background: rgba(132,96,64,0.1); }
+    .amb-mini i { display: block; height: 100%; background: var(--musgo); }
+    .amb-mini i.used { background: rgba(83,98,69,0.35); }
+    .amb-mini i.new { background: var(--ink); }
+    .scen { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+    .scen-card {
+      padding: 14px 14px 16px;
+      background: var(--blanco);
+      border: 0.75px solid var(--line);
+      border-radius: var(--radius);
+    }
+    .scen-card.is-base { background: var(--musgo); color: var(--blanco); border-color: transparent; }
+    .scen-card.is-base .kicker { color: rgba(248,247,244,0.6); }
+    .scen-card.is-base .muted { color: rgba(248,247,244,0.62); }
+    .scen-card .n {
+      font-family: var(--serif); font-weight: 400; font-size: 26px;
+      letter-spacing: -0.03em; line-height: 1; margin: 6px 0 6px;
+    }
+
+    /* ══════════════════════════════════════
+       12. CLOSE
+       ══════════════════════════════════════ */
+    .close {
+      flex: 1; min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: var(--blanco);
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .pago-bar {
+      display: flex; height: 48px;
+      width: 100%;
+      min-width: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .pago-30 {
+      width: 30%; background: var(--musgo);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase;
+      min-width: 0;
+    }
+    .pago-70 {
+      flex: 1; min-width: 0; background: rgba(248,247,244,0.1);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(248,247,244,0.86); font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .pago-legend {
+      display: flex; justify-content: space-between; margin-top: 8px;
+      color: rgba(248,247,244,0.58); font-size: 11.5px;
+    }
+    .pago-steps {
+      display: grid; grid-template-columns: 1fr 1fr 1fr;
+      gap: 24px; margin-top: 28px;
+    }
+    .pago-step .n {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 22px; color: var(--arena); line-height: 1; margin-bottom: 8px;
+    }
+    .pago-step p { font-size: 14px; line-height: 1.4; color: rgba(248,247,244,0.7); }
+
+    .close-contact {
+      position: relative;
+      z-index: 2;
+      flex: 0 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+      align-items: start;
+      padding: 0 var(--mg) 22px;
+    }
+    .close-contact .left { display: flex; flex-direction: column; }
+    .close-contact .right {
+      display: flex;
+      flex-direction: column;
+    }
+    .close-cta { font-size: 34px; color: var(--blanco); max-width: 11em; }
+    .close-hero {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    /* Foto completa, a lo ancho de la página. Sin ampliar ni recortar. */
+    .close-hero img {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -700;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: contain;
+      object-position: center center;
+      transform: translateY(-180px);
+      filter: saturate(0.74) brightness(0.8);
+    }
+    .close::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 40%;
+      z-index: 1;
+      background: linear-gradient(to top,
+        #21201E 0%,
+        rgba(33,32,30,0.94) 24%,
+        rgba(33,32,30,0.62) 52%,
+        rgba(33,32,30,0.18) 76%,
+        transparent 100%);
+      pointer-events: none;
+    }
+    .close-sub {
+      margin-top: 14px; font-size: 14px; line-height: 1.55;
+      color: rgba(248,247,244,0.58); max-width: 280px;
+    }
+    .brand-lockup {
+      width: 148px; height: 42px;
+      background: url("assets/raices_logo_texto_caliza.png") left center / contain no-repeat;
+    }
+    .close-place .serif-title { font-size: 28px; color: var(--blanco); margin-top: 4px; }
+    .wa {
+      display: flex; align-items: center; gap: 14px;
+      margin-top: 0;
+      padding: 14px 16px;
+      border: 0.75px solid rgba(196, 169, 125, 0.45);
+      background: rgba(22, 21, 18, 0.55);
+      color: var(--blanco);
+      width: 100%;
+      border-radius: var(--radius);
+      text-decoration: none;
+      cursor: pointer;
+      position: relative;
+      z-index: 3;
+    }
+    .wa:hover {
+      border-color: #25D366;
+      background: rgba(37, 211, 102, 0.12);
+    }
+    .wa-icon {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      color: #25D366;
+    }
+    .wa .num {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 26px; letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .wa-lbl {
+      font-size: 10px; font-weight: 500; letter-spacing: 0.10em;
+      text-transform: uppercase; color: var(--arena); margin-bottom: 6px;
+    }
+    .close-legal {
+      margin-top: 12px; font-size: 11px; line-height: 1.5;
+      color: rgba(248,247,244,0.5);
+    }
+    .close-links {
+      display: grid;
+      grid-template-columns: auto auto;
+      justify-content: start;
+      align-items: start;
+      column-gap: 52px;
+      margin-top: 20px;
+    }
+    .close-links a { display: block; text-decoration: none; color: var(--caliza); }
+    .close-links a span {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--arena);
+    }
+    .close-links a b { font-weight: 400; font-size: 16px; letter-spacing: 0.01em; }
+    .close-legal { margin-top: 26px !important; font-size: 10px !important; color: rgba(248,247,244,0.4) !important; }
+
+    @media (max-width: 640px) {
+      .unit-spec {
+        grid-template-columns: 1fr;
+      }
+      .unit-metrics,
+      .unit-meta {
+        display: flex;
+        flex-direction: column;
+      }
+      .unit-prog {
+        grid-column: auto;
+        box-shadow: none;
+      }
+      .um,
+      .unit-stock {
+        box-shadow: 0 -1px 0 rgba(133, 96, 64, 0.12);
+      }
+      .um:first-child { box-shadow: none; }
+    }
+
+    @media print {
+      html, body {
+        width: auto;
+        margin: 0;
+        background: #fff;
+      }
+      .page {
+        margin: 0; box-shadow: none;
+        page-break-after: always; break-after: page;
+        page-break-inside: avoid; break-inside: avoid;
+        width: 210mm !important;
+        height: 297mm !important;
+        min-height: 297mm !important;
+        max-height: 297mm !important;
+        min-width: 210mm !important;
+        max-width: 210mm !important;
+        overflow: hidden !important;
+      }
+      .page:last-child { page-break-after: auto; break-after: auto; }
+      body[data-edicion="precios"] .page--prices { page-break-after: auto; break-after: auto; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+    @page { size: A4 portrait; margin: 0; }
+    @page land { size: A4 landscape; margin: 0; }
+  </style>
+  <!-- Componentes de la carpeta de inversión (src/investment.css) -->
+  <style>
+/* ═══════════════════════════════════════════════════════════════
+   Carpeta de inversión — Ceibo Vidal
+   Extiende el CSS de la carpeta de venta (que se inyecta antes).
+   Solo componentes nuevos, con prefijo .iv-. Tokens, tipografías,
+   encabezados y pies provienen de carpeta-de-venta.html.
+
+   Criterios:
+   - Legibilidad en celular: cuerpo ≥ 14.5px, tablas ≥ 13.5px, notas ≥ 10.5px.
+   - Sin degradados, filtros ni mix-blend sobre imágenes (se ven mal en
+     visores de PDF móviles): los velos se hornean en la imagen al compilar.
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  --esc-1: #C4A97D; /* conservador · arena */
+  --esc-2: #7E8E5F; /* intermedio · liquen */
+  --esc-3: #536245; /* optimista · musgo */
+  --on-dark: rgba(248, 247, 244, 0.82);
+  --on-dark-soft: rgba(248, 247, 244, 0.6);
+}
+
+/* ─── Estructura de página ─── */
+.iv {
+  flex: 1; min-height: 0;
+  display: flex; flex-direction: column;
+  padding: 30px var(--mg) 22px;
+}
+.iv > * { flex: 0 0 auto; }
+.iv-grow { flex: 1 1 auto; min-height: 0; }
+.iv-push { margin-top: auto; }
+.iv-head-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin-bottom: 10px; min-height: 16px;
+}
+.iv-head .serif-title { font-size: 36px; max-width: 16em; }
+.iv-head .serif-title.is-long { font-size: 31px; line-height: 1.14; }
+.page--dark .iv-head .serif-title { color: var(--blanco); }
+.iv-lead {
+  margin-top: 18px;
+  font-size: 15.5px; line-height: 1.6; color: var(--tierra);
+  max-width: 38em;
+}
+.page--dark .iv-lead { color: var(--on-dark); }
+.iv-p { font-size: 14.5px; line-height: 1.6; color: var(--tierra); }
+.page--dark .iv-p { color: var(--on-dark); }
+.iv-h {
+  font-family: var(--serif); font-weight: 400;
+  font-size: 22px; letter-spacing: 0.01em; line-height: 1.15; color: var(--ink);
+}
+.page--dark .iv-h { color: var(--blanco); }
+.iv-label {
+  font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--niebla);
+}
+.page--dark .iv-label { color: var(--arena); }
+.iv-sec { margin-top: 30px; }
+.iv-sec--sm { margin-top: 22px; }
+.iv-sec--lg { margin-top: 38px; }
+
+/* ─── Etiquetas de tipo de información ─── */
+.iv-tag {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 9.5px; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--niebla); white-space: nowrap;
+}
+.iv-tag::before {
+  content: ""; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--musgo); flex: 0 0 auto;
+}
+.iv-tag--proy::before { background: var(--arena); }
+.iv-tag--neg::before { background: var(--ceibo); }
+.iv-tag--contr::before { background: transparent; box-shadow: inset 0 0 0 1.5px var(--niebla); }
+.page--dark .iv-tag { color: var(--on-dark-soft); }
+.page--dark .iv-tag--contr::before { box-shadow: inset 0 0 0 1.5px var(--on-dark-soft); }
+.page--dark .iv-tag:not(.iv-tag--proy):not(.iv-tag--neg):not(.iv-tag--contr)::before { background: var(--liquen); }
+
+/* ─── Notas al pie ─── */
+.iv-note {
+  font-size: 10.5px; line-height: 1.55; color: #5B5C56;
+  padding-top: 12px; border-top: 0.75px solid var(--line);
+}
+.iv-note + .iv-note { border-top: none; padding-top: 5px; }
+.page--dark .iv-note { color: rgba(248, 247, 244, 0.6); border-top-color: var(--line-dark); }
+.iv-note b { font-weight: 600; }
+
+/* ─── Cifras destacadas ─── */
+.iv-stat .n {
+  font-family: var(--serif); font-weight: 400;
+  font-size: 52px; letter-spacing: -0.045em; line-height: 0.95; color: var(--ink);
+  white-space: nowrap;
+}
+.iv-stat .n small {
+  font-size: 0.32em; letter-spacing: 0.02em; color: var(--niebla);
+  margin-right: 0.35em; font-weight: 400;
+}
+.iv-stat .n sup, .iv-stat .n i {
+  font-style: normal; font-size: 0.32em; letter-spacing: 0.02em; color: var(--niebla);
+  margin-left: 0.3em; vertical-align: baseline;
+}
+.iv-stat .l {
+  margin-top: 11px;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--ink);
+}
+.iv-stat .s { margin-top: 5px; font-size: 13px; line-height: 1.45; color: var(--tierra); }
+.page--dark .iv-stat .n { color: var(--blanco); }
+.page--dark .iv-stat .n small, .page--dark .iv-stat .n i { color: var(--on-dark-soft); }
+.page--dark .iv-stat .l { color: var(--arena); }
+.page--dark .iv-stat .s { color: var(--on-dark-soft); }
+.iv-stat--md .n { font-size: 38px; }
+.iv-stat--sm .n { font-size: 27px; letter-spacing: -0.03em; }
+.iv-stat--xl .n { font-size: 74px; }
+.iv-stat.is-musgo .n { color: var(--musgo); }
+
+/* ─── Grillas con filetes ─── */
+.iv-rgrid { display: grid; border-top: 0.75px solid var(--line); }
+.iv-rgrid > * { padding: 18px 18px 0 0; min-width: 0; }
+.iv-rgrid > * + * { padding-left: 18px; border-left: 0.75px solid var(--line); }
+.iv-rgrid.c2 { grid-template-columns: 1fr 1fr; }
+.iv-rgrid.c3 { grid-template-columns: repeat(3, 1fr); }
+.iv-rgrid.c4 { grid-template-columns: repeat(4, 1fr); }
+.iv-rgrid.c5 { grid-template-columns: repeat(5, auto); justify-content: space-between; }
+.page--dark .iv-rgrid, .page--dark .iv-rgrid > * + * { border-color: var(--line-dark); }
+.iv-rgrid .t {
+  font-family: var(--serif); font-size: 19px; letter-spacing: 0; line-height: 1.2; color: var(--ink);
+}
+.page--dark .iv-rgrid .t { color: var(--blanco); }
+.iv-rgrid .k { font-family: var(--serif); font-size: 16px; color: var(--musgo); margin-bottom: 8px; }
+.page--dark .iv-rgrid .k { color: var(--arena); }
+.iv-rgrid p { margin-top: 7px; font-size: 13.5px; line-height: 1.5; color: var(--tierra); }
+.page--dark .iv-rgrid p { color: var(--on-dark-soft); }
+/* grilla en filas (2 filas) */
+.iv-rgrid.rows > *:nth-child(n + 4) { margin-top: 20px; }
+.iv-rgrid.c3.rows > *:nth-child(3n + 1) { padding-left: 0; border-left: none; }
+.iv-rgrid.c3.rows { row-gap: 0; }
+.iv-rgrid.c3.rows > *:nth-child(n + 4) { border-top: 0.75px solid var(--line); margin-top: 22px; }
+.iv-rgrid.c3.rows > * { padding-bottom: 0; }
+
+/* ─── Tarjetas ─── */
+.iv-card {
+  background: var(--blanco); border-radius: var(--radius);
+  padding: 22px 24px 22px; min-width: 0;
+}
+.page--blanco .iv-card { background: var(--lino); }
+.iv-card--musgo { background: var(--musgo) !important; color: var(--blanco); }
+.iv-card--ink { background: var(--ink) !important; color: var(--blanco); }
+.iv-card--dash {
+  background: transparent !important;
+  border: 1px dashed rgba(95, 70, 50, 0.5);
+}
+.page--dark .iv-card { background: rgba(248, 247, 244, 0.06); }
+.iv-card--musgo .iv-label, .iv-card--ink .iv-label { color: rgba(248, 247, 244, 0.66); }
+.iv-card--musgo .iv-h, .iv-card--ink .iv-h { color: var(--blanco); }
+.iv-cols { display: grid; gap: 14px; }
+.iv-cols.c2 { grid-template-columns: 1fr 1fr; }
+.iv-cols.c3 { grid-template-columns: repeat(3, 1fr); }
+.iv-cols.gap-lg { gap: 30px; }
+
+/* ─── Listas ─── */
+.iv-list { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+.iv-list li {
+  position: relative; padding-left: 17px;
+  font-size: 14.5px; line-height: 1.5; color: var(--tierra);
+}
+.iv-list li::before {
+  content: ""; position: absolute; left: 0; top: 8px;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--arena);
+}
+.iv-list li b { font-weight: 600; color: var(--ink); }
+.iv-list--sm li { font-size: 13.5px; }
+.iv-list--x li::before {
+  width: 9px; height: 1.5px; border-radius: 0; top: 10px; background: var(--niebla);
+}
+.page--dark .iv-list li, .iv-card--musgo .iv-list li, .iv-card--ink .iv-list li { color: var(--on-dark); }
+.page--dark .iv-list li b, .iv-card--musgo .iv-list li b, .iv-card--ink .iv-list li b { color: var(--blanco); }
+.iv-card--musgo .iv-list li::before { background: rgba(248, 247, 244, 0.7); }
+
+/* ─── Filas clave / valor ─── */
+.iv-kv { display: flex; flex-direction: column; }
+.iv-kv > div {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  padding: 11px 0; border-top: 0.75px solid var(--line);
+}
+.iv-kv > div:first-child { border-top: none; padding-top: 0; }
+.iv-kv .k { font-size: 13.5px; line-height: 1.35; color: var(--tierra); }
+.iv-kv .k small { display: block; font-size: 11.5px; color: var(--niebla); margin-top: 2px; }
+.iv-kv .v {
+  font-family: var(--serif); font-size: 18px; letter-spacing: -0.01em; color: var(--ink);
+  white-space: nowrap; text-align: right;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.iv-kv .v.is-big { font-size: 28px; letter-spacing: -0.03em; color: var(--musgo); }
+.iv-kv .v.is-text { font-family: var(--sans); font-size: 13.5px; font-weight: 500; white-space: normal; }
+.page--dark .iv-kv > div, .iv-card--ink .iv-kv > div, .iv-card--musgo .iv-kv > div { border-top-color: var(--line-dark); }
+.page--dark .iv-kv .k, .iv-card--ink .iv-kv .k, .iv-card--musgo .iv-kv .k { color: var(--on-dark); }
+.page--dark .iv-kv .v, .iv-card--ink .iv-kv .v, .iv-card--musgo .iv-kv .v { color: var(--blanco); }
+.page--dark .iv-kv .k small { color: var(--on-dark-soft); }
+
+/* ─── Tablas ─── */
+.iv-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.iv-table th {
+  font-size: 10.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--tierra); text-align: right; padding: 0 0 10px 10px;
+  border-bottom: 1.25px solid rgba(95, 70, 50, 0.55); vertical-align: bottom; line-height: 1.3;
+}
+.iv-table th:first-child, .iv-table td:first-child { text-align: left; padding-left: 0; }
+.iv-table td {
+  padding: 12px 0 12px 10px; border-bottom: 0.75px solid var(--line);
+  font-size: 13.5px; line-height: 1.35; color: var(--tierra); vertical-align: baseline;
+}
+.iv-table td.num {
+  text-align: right; white-space: nowrap;
+  font-family: var(--serif); font-size: 16px; color: var(--ink);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.iv-table tr.is-key td { color: var(--ink); font-weight: 600; }
+.iv-table tr.is-key td.num { font-size: 20px; font-weight: 500; color: var(--musgo); letter-spacing: -0.02em; }
+.iv-table tr.is-sub td { color: var(--niebla); }
+.iv-table tr.is-sub td.num { color: var(--tierra); font-size: 15px; }
+.iv-table tr.is-group td {
+  padding-top: 18px; padding-bottom: 7px; border-bottom: 1.25px solid rgba(95, 70, 50, 0.55);
+  font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink);
+}
+.iv-table tbody tr:last-child td { border-bottom: none; }
+.iv-table td.neg, .iv-table tr.is-key td.neg { color: var(--ceibo); }
+.iv-table th .dot, .iv-dot {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px;
+  background: var(--esc-1); vertical-align: 0;
+}
+.iv-dot.e2, .iv-table th .dot.e2 { background: var(--esc-2); }
+.iv-dot.e3, .iv-table th .dot.e3 { background: var(--esc-3); }
+.iv-table--tight td { padding-top: 8.5px; padding-bottom: 8.5px; }
+.iv-table--tight td.num { font-size: 15px; }
+.iv-table td .u { font-weight: 600; color: var(--ink); }
+.iv-table td.muted-num { color: var(--niebla) !important; }
+
+/* ─── Estructura jurídica ─── */
+.iv-flow { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr 22px 1fr; align-items: stretch; }
+.iv-flow .step {
+  background: var(--lino); border-radius: var(--radius); padding: 15px 14px 14px; min-width: 0;
+}
+.iv-flow .step.is-end { background: var(--musgo); }
+.iv-flow .step .k { font-size: 9.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--niebla); }
+.iv-flow .step .t { margin-top: 8px; font-family: var(--serif); font-size: 17px; line-height: 1.15; color: var(--ink); }
+.iv-flow .step p { margin-top: 7px; font-size: 12px; line-height: 1.45; color: var(--tierra); }
+.iv-flow .step.is-end .k { color: rgba(248, 247, 244, 0.66); }
+.iv-flow .step.is-end .t { color: var(--blanco); }
+.iv-flow .step.is-end p { color: rgba(248, 247, 244, 0.82); }
+.iv-flow .arrow { display: flex; align-items: center; justify-content: center; color: var(--arena); }
+.iv-flow .arrow svg { width: 14px; height: 14px; }
+.iv-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.iv-chips span {
+  padding: 9px 14px; border-radius: 100px; border: 0.75px solid rgba(95, 70, 50, 0.4);
+  font-size: 13px; font-weight: 500; color: var(--ink); white-space: nowrap;
+}
+.page--dark .iv-chips span { border-color: rgba(248, 247, 244, 0.3); color: var(--blanco); }
+.iv-quote {
+  font-family: var(--serif); font-size: 21px; line-height: 1.38; letter-spacing: 0.005em; color: var(--ink);
+  padding-left: 20px; border-left: 2px solid var(--arena); max-width: 30em;
+}
+
+/* ─── Barras horizontales (capital vs reventa) ─── */
+.iv-hbars { display: flex; flex-direction: column; gap: 13px; }
+.iv-hbar { display: grid; grid-template-columns: 104px 1fr; column-gap: 14px; align-items: center; }
+.iv-hbar .nm { font-size: 12.5px; font-weight: 500; color: var(--tierra); line-height: 1.25; }
+.iv-hbar .tr { display: flex; height: 30px; align-items: stretch; }
+.iv-hbar .cap { background: rgba(33, 32, 30, 0.82); border-radius: 3px 0 0 3px; }
+.iv-hbar .gain { border-radius: 0 3px 3px 0; background: var(--esc-1); }
+.iv-hbar.e2 .gain { background: var(--esc-2); }
+.iv-hbar.e3 .gain { background: var(--esc-3); }
+.iv-hbar .lab { display: flex; align-items: center; padding-left: 10px; font-family: var(--serif); font-size: 15px; color: var(--ink); white-space: nowrap; }
+.iv-hbar .lab small { font-family: var(--sans); font-size: 11.5px; color: var(--niebla); margin-left: 7px; }
+.iv-hbar.base .cap { border-radius: 3px; }
+
+/* ─── Capital disponible ─── */
+.iv-combo { display: grid; grid-template-columns: 196px 1fr; column-gap: 22px; padding: 16px 0; border-top: 0.75px solid var(--line); align-items: start; }
+.iv-combo:last-child { border-bottom: 0.75px solid var(--line); }
+.iv-combo .nm { font-family: var(--serif); font-size: 19px; line-height: 1.15; color: var(--ink); }
+.iv-combo .idea { margin-top: 5px; font-size: 12.5px; line-height: 1.4; color: var(--niebla); }
+.iv-combo .units { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 5px; }
+.iv-combo .units span { padding: 4px 9px; border-radius: 100px; background: var(--musgo); color: var(--blanco); font-size: 11.5px; font-weight: 600; letter-spacing: 0.04em; }
+.iv-use .bar { display: flex; height: 22px; border-radius: 4px; overflow: hidden; background: rgba(132, 96, 64, 0.12); }
+.iv-use .bar i { display: block; background: var(--musgo); }
+.iv-use .lg { display: flex; justify-content: space-between; margin-top: 7px; gap: 10px; }
+.iv-use .lg div { font-size: 12px; color: var(--tierra); }
+.iv-use .lg b { display: block; font-family: var(--serif); font-weight: 400; font-size: 18px; color: var(--ink); margin-top: 1px; white-space: nowrap; }
+.iv-use .lg div:last-child { text-align: right; }
+.iv-ret { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 11px; }
+.iv-ret > div { padding: 0 12px; border-left: 0.75px solid var(--line); }
+.iv-ret > div:first-child { padding-left: 0; border-left: none; }
+.iv-ret .e { font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--niebla); white-space: nowrap; }
+.iv-ret .r { margin-top: 4px; font-family: var(--serif); font-size: 24px; letter-spacing: -0.03em; color: var(--ink); line-height: 1.1; }
+.iv-ret .c { margin-top: 2px; font-size: 11.5px; color: var(--tierra); }
+.iv-combo .rem-note { margin-top: 8px; font-size: 12px; line-height: 1.45; color: var(--tierra); }
+
+/* ─── Solidez ─── */
+.iv-stack { display: flex; height: 46px; border-radius: 5px; overflow: hidden; gap: 2px; }
+.iv-stack i { display: flex; align-items: center; padding: 0 12px; font-style: normal; font-size: 11.5px; font-weight: 600; letter-spacing: 0.04em; white-space: nowrap; min-width: 0; }
+.iv-stack .s1 { background: var(--arena); color: var(--ink); }
+.iv-stack .s2 { background: rgba(248, 247, 244, 0.14); color: var(--on-dark); }
+.iv-stack--light .s1 { background: var(--musgo); color: var(--blanco); }
+.iv-stack--light .s2 { background: rgba(83, 98, 69, 0.26); color: var(--ink); }
+.iv-stack-lg { display: grid; margin-top: 10px; }
+.iv-stack-lg > div { min-width: 0; }
+.iv-stack-lg .l { font-size: 12.5px; line-height: 1.35; color: var(--on-dark-soft); }
+.iv-stack-lg .v { font-family: var(--serif); font-size: 24px; letter-spacing: -0.02em; color: var(--blanco); margin-top: 3px; white-space: nowrap; }
+.iv-stack-lg .v small { font-family: var(--sans); font-size: 12px; color: var(--on-dark-soft); margin-left: 6px; letter-spacing: 0; }
+.iv-stack-lg--light .l { color: var(--tierra); }
+.iv-stack-lg--light .v { color: var(--ink); }
+.iv-stack-lg--light .v small { color: var(--niebla); }
+.iv-cap { display: grid; grid-template-columns: 0.86fr 1.14fr; gap: 34px; align-items: start; }
+
+/* ─── Ajustes ─── */
+.iv-rgrid.is-compact .t { font-size: 16.5px; }
+.iv-rgrid.is-compact p { font-size: 13px; margin-top: 5px; }
+.iv-rgrid.is-compact > * { padding-top: 14px; }
+.iv-table th { white-space: nowrap; }
+.iv-table--tight th { letter-spacing: 0.03em; }
+
+/* ─── Resumen: tabla de datos ─── */
+.iv-facts { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.iv-facts td {
+  padding: 10px 14px 10px 0; border-top: 0.75px solid var(--line);
+  font-size: 13.5px; line-height: 1.45; color: var(--tierra); vertical-align: top;
+}
+.iv-facts td:first-child {
+  font-size: 10.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--niebla); padding-top: 12px;
+}
+.iv-facts b { font-weight: 600; color: var(--ink); }
+.iv-facts--when td { padding: 9px 14px 9px 0; }
+.iv-facts--when td.when {
+  font-family: var(--serif); font-size: 16px; letter-spacing: 0; text-transform: none;
+  font-weight: 400; color: var(--musgo); padding-top: 8px;
+}
+
+/* ─── Condiciones: tres bloques ─── */
+.iv-trio { display: grid; grid-template-columns: 0.8fr 1.7fr 1fr; gap: 10px; }
+.iv-trio > div { border-radius: var(--radius); padding: 18px 20px 16px; min-width: 0; }
+.iv-trio .a { background: var(--musgo); color: var(--blanco); }
+.iv-trio .b { background: var(--blanco); color: var(--ink); }
+.iv-trio .c { background: var(--ink); color: var(--blanco); }
+.iv-trio .pct { font-family: var(--serif); font-size: 50px; letter-spacing: -0.05em; line-height: 0.9; }
+.iv-trio .c .pct { color: var(--arena); }
+.iv-trio .t { margin-top: 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.03em; }
+.iv-trio p { margin-top: 5px; font-size: 12.5px; line-height: 1.45; opacity: 0.88; }
+
+/* ─── Tablas: refuerzos ─── */
+.iv-table td.is-strong { font-weight: 500; color: var(--musgo); }
+.iv-table td .iv-dot { margin-right: 8px; }
+.iv-table td.dual { padding-top: 6px; padding-bottom: 6px; line-height: 1.15; }
+.iv-table td.dual span { display: block; }
+.iv-table td.dual .g { font-size: 15.5px; color: var(--ink); }
+.iv-table td.dual .n { font-family: var(--sans); font-size: 11.5px; color: var(--niebla); margin-top: 2px; }
+.iv-table td.dual .neg { color: var(--ceibo); }
+.iv-key b { font-family: var(--serif); font-weight: 400; margin-right: 8px; }
+.iv-key .iv-keyg { font-size: 15px; color: var(--ink); }
+.iv-key .iv-keyn { font-size: 11.5px; font-family: var(--sans); color: var(--niebla); }
+.iv-key { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 12px; color: var(--tierra); align-items: baseline; }
+
+/* ─── Solidez: cifras y mini tablas ─── */
+.iv-stat--lg .n { font-size: 56px; }
+.iv-mini { width: 100%; border-collapse: collapse; }
+.iv-mini td { padding: 9px 0; border-top: 0.75px solid var(--line); font-size: 13.5px; color: var(--tierra); vertical-align: baseline; }
+.iv-mini td small { display: block; font-size: 11.5px; color: var(--niebla); margin-top: 2px; }
+.iv-mini td.num { text-align: right; white-space: nowrap; font-family: var(--serif); font-size: 17px; color: var(--ink); padding-left: 10px; font-variant-numeric: tabular-nums lining-nums; }
+.iv-stack i { height: 100%; }
+
+/* ─── Liquidez: alternativas ─── */
+.iv-alt { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.iv-alt td { padding: 13px 14px 13px 0; border-top: 0.75px solid var(--line); font-size: 13.5px; line-height: 1.5; color: var(--tierra); vertical-align: top; }
+.iv-alt tr:last-child td { border-bottom: 0.75px solid var(--line); }
+.iv-alt td:first-child b { display: block; font-family: var(--serif); font-weight: 400; font-size: 17px; line-height: 1.2; color: var(--ink); }
+.iv-alt td:first-child span { display: block; margin-top: 4px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--arena); }
+.iv-alt td b { font-weight: 600; color: var(--ink); }
+.iv-alt tr.is-alt td:last-child { background: rgba(83, 98, 69, 0.07); padding-left: 14px; }
+.iv-risk2 { list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: 30px; }
+.iv-risk2 li { display: grid; grid-template-columns: 28px 1fr; padding: 9px 0; border-top: 0.75px solid var(--line); }
+.iv-risk2 li:nth-child(-n + 2) { border-top: 1.25px solid rgba(95, 70, 50, 0.55); }
+.iv-risk2 li i { font-style: normal; font-family: var(--serif); font-size: 14px; color: var(--arena); line-height: 1.45; }
+.iv-risk2 li b { display: block; font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.35; }
+.iv-risk2 li span { display: block; margin-top: 1px; font-size: 12.5px; line-height: 1.4; color: var(--tierra); }
+
+/* ─── Cierre: momentos, equipo y contacto ─── */
+.iv-moments { display: grid; grid-template-columns: 1fr 16px 1fr 16px 1fr 16px 1fr; align-items: center; }
+.iv-moments div { padding: 9px 8px; border: 0.75px solid rgba(95, 70, 50, 0.4); border-radius: 100px; text-align: center; font-size: 12.5px; font-weight: 500; color: var(--ink); white-space: nowrap; }
+.iv-moments svg { width: 12px; height: 12px; color: var(--arena); justify-self: center; }
+.iv-teamgrid { display: grid; grid-template-columns: repeat(4, 1fr); border-radius: var(--radius); padding: 20px 6px 18px; }
+.iv-teamgrid > div { padding: 0 16px; border-left: 0.75px solid var(--line-dark); min-width: 0; }
+.iv-teamgrid > div:first-child { border-left: none; }
+.iv-teamgrid .lg { height: 34px; display: flex; align-items: center; }
+.iv-teamgrid .lg img { display: block; width: auto; max-width: 100%; }
+.iv-teamgrid .lg .txt { font-family: var(--serif); font-size: 18px; letter-spacing: 0.04em; line-height: 1.05; color: var(--caliza); }
+.iv-teamgrid .lg .txt small { display: block; font-family: var(--sans); font-size: 7.5px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; margin-top: 4px; color: rgba(209, 199, 186, 0.8); }
+.iv-teamgrid .role { margin-top: 12px; font-size: 9.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--arena); line-height: 1.35; }
+.iv-teamgrid p { margin-top: 7px; font-size: 12px; line-height: 1.5; color: var(--on-dark); }
+.iv-note a { color: inherit; text-decoration: underline; text-decoration-color: rgba(95, 70, 50, 0.35); text-underline-offset: 3px; }
+.iv-contact { background: var(--ink); border-radius: var(--radius); padding: 22px 28px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px; align-items: center; }
+.iv-contact-t { margin-top: 10px; font-family: var(--serif); font-size: 19px; line-height: 1.3; color: var(--blanco); }
+.iv-contact .wa .num { font-size: 22px; }
+.iv-contact .close-links { margin-top: 14px; }
+.iv-rgrid--res { display: grid; grid-template-columns: 1fr 0.95fr 1.3fr 1fr; border-top: 0.75px solid var(--line); }
+.iv-rgrid--res .n { font-size: 25px; }
+.iv-table--tight th { white-space: nowrap; }
+
+  </style>
+</head>
+<body>
+
+<!-- portada -->
+<div data-id="portada" class="page cover cover--seal">
+  <img src="assets/raices_logo_completo_caliza.png" alt="Raíces Developers" />
+  <div class="seal-cap">Carpeta de inversión · Ceibo Vidal</div>
+</div>
+
+<!-- portada-fachada -->
+<div data-id="portada-fachada" class="page cover">
+  <div class="cover-hero">
+    <img class="render-img" src=".cache/img/155dcec364-imagen_fachada_perfil_v1.jpg" alt="Fachada Ceibo Vidal — Vidal 3849" />
+    <div class="cover-grad-top"></div>
+    <div class="cover-grad-bot"></div>
+    <div class="cover-bar">
+      <img class="logo-mark" src="assets/raices_logo_texto_caliza.png" alt="Raíces Developers" style="height:32px;" />
+      <span>Carpeta de inversión</span>
+    </div>
+  </div>
+  <div class="cover-copy">
+    <div class="cover-meta cover-meta--logo" style="align-items:center;margin-top:0;">
+      <div style="flex:1 0 auto;">
+        <h1><img src="assets/ceibo_logo_lino.png" alt="Ceibo Vidal" style="height:98px;width:auto;max-width:none;display:block;margin-left:-7px;" /></h1>
+        <div class="cm-val" style="margin-top:8px;font-size:19px;letter-spacing:0.01em;color:#DCD7CC;">Vidal 3849</div>
+      </div>
+      <div>
+        <div class="cover-place" style="margin-top:0;font-size:14px;">Saavedra</div>
+        <div class="cm-lbl">Barrio</div>
+      </div>
+      <div>
+        <div class="cm-val">12</div>
+        <div class="cm-lbl">Unidades</div>
+      </div>
+      <div>
+        <div class="cm-val">1 · 2 · 3</div>
+        <div class="cm-lbl">Ambientes</div>
+      </div>
+      <div>
+        <div class="cm-val">2029</div>
+        <div class="cm-lbl">Entrega</div>
+      </div>
+    </div>
+    <div class="cover-partner">
+      <span class="cover-partner-lbl">Con el respaldo de</span>
+      <div class="cover-partner-logos">
+        <div class="cover-gyd-wrap"><img class="cover-gyd" src="assets/partners/gyd-wordmark-caliza.png" alt="G&amp;D Developers" /><span class="cover-gyd-role"></span></div>
+        <img class="cover-daimar" src="assets/partners/daimar-developers-caliza.png" alt="Daimar Developers" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- lista-precios -->
+<div data-id="lista-precios" class="page page--suelo page--prices page--restricted">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="price-page">
+    <div>
+      <div class="kicker" style="margin-bottom:8px;">Preventa 1 · Hasta el 01/12/2026</div>
+      <div class="serif-title" style="font-size:34px;">Lista de precios</div>
+      <div class="accent"></div>
+    </div>
+    <div class="plist-wrap">
+    <table class="plist">
+      <colgroup>
+        <col class="piso" />
+        <col class="unidad" />
+        <col />
+        <col />
+        <col />
+        <col class="amen" />
+        <col class="precio" />
+        <col class="rate" />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Piso</th>
+          <th>Unidad</th>
+          <th class="num">Cubierto</th>
+          <th class="num">Descubierto</th>
+          <th class="num">Total</th>
+          <th class="num amen">Total<br>con amenities</th>
+          <th class="num">Precio <span class="th-usd">(USD)</span></th>
+          <th class="num amen">USD/m²<br></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="floor-cell" rowspan="3">1ro</td>
+          <td><span class="uname">A · 3 amb.</span><span class="usub">Frente</span></td>
+          <td class="num area">71</td>
+          <td class="num area">11</td>
+          <td class="num">82</td>
+          <td class="num">86</td>
+          <td class="num price">234.715</td>
+          <td class="num rate">2.729</td>
+        </tr>
+        <tr>
+          <td><span class="uname">B · Monoambiente</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">34</td>
+          <td class="num area">3</td>
+          <td class="num">37</td>
+          <td class="num">39</td>
+          <td class="num price">101.660</td>
+          <td class="num rate">2.607</td>
+        </tr>
+        <tr>
+          <td><span class="uname">C · 2 amb.</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">48</td>
+          <td class="num area">6</td>
+          <td class="num">54</td>
+          <td class="num">57</td>
+          <td class="num price">149.564</td>
+          <td class="num rate">2.624</td>
+        </tr>
+        <tr class="floor-break">
+          <td class="floor-cell" rowspan="3">2do</td>
+          <td><span class="uname">A · 3 amb.</span><span class="usub">Frente</span></td>
+          <td class="num area">71</td>
+          <td class="num area">11</td>
+          <td class="num">82</td>
+          <td class="num">86</td>
+          <td class="num price">239.554</td>
+          <td class="num rate">2.786</td>
+        </tr>
+        <tr>
+          <td><span class="uname">B · Monoambiente</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">34</td>
+          <td class="num area">3</td>
+          <td class="num">37</td>
+          <td class="num">39</td>
+          <td class="num price">103.756</td>
+          <td class="num rate">2.660</td>
+        </tr>
+        <tr>
+          <td><span class="uname">C · 2 amb.</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">48</td>
+          <td class="num area">6</td>
+          <td class="num">54</td>
+          <td class="num">57</td>
+          <td class="num price">152.648</td>
+          <td class="num rate">2.678</td>
+        </tr>
+        <tr class="floor-break">
+          <td class="floor-cell" rowspan="3">3ro</td>
+          <td><span class="uname">A · 3 amb.</span><span class="usub">Frente</span></td>
+          <td class="num area">71</td>
+          <td class="num area">11</td>
+          <td class="num">82</td>
+          <td class="num">86</td>
+          <td class="num price">244.394</td>
+          <td class="num rate">2.842</td>
+        </tr>
+        <tr>
+          <td><span class="uname">B · Monoambiente</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">34</td>
+          <td class="num area">3</td>
+          <td class="num">37</td>
+          <td class="num">39</td>
+          <td class="num price">105.852</td>
+          <td class="num rate">2.714</td>
+        </tr>
+        <tr>
+          <td><span class="uname">C · 2 amb.</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">48</td>
+          <td class="num area">6</td>
+          <td class="num">54</td>
+          <td class="num">57</td>
+          <td class="num price">155.732</td>
+          <td class="num rate">2.732</td>
+        </tr>
+        <tr class="floor-break">
+          <td class="floor-cell" rowspan="3">4to</td>
+          <td><span class="uname">A · 3 amb.</span><span class="usub">Frente</span></td>
+          <td class="num area">71</td>
+          <td class="num area">11</td>
+          <td class="num">82</td>
+          <td class="num">86</td>
+          <td class="num price">249.233</td>
+          <td class="num rate">2.898</td>
+        </tr>
+        <tr>
+          <td><span class="uname">B · Monoambiente</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">34</td>
+          <td class="num area">3</td>
+          <td class="num">37</td>
+          <td class="num">39</td>
+          <td class="num price">107.948</td>
+          <td class="num rate">2.768</td>
+        </tr>
+        <tr>
+          <td><span class="uname">C · 2 amb.</span><span class="usub">Contrafrente</span></td>
+          <td class="num area">48</td>
+          <td class="num area">6</td>
+          <td class="num">54</td>
+          <td class="num">57</td>
+          <td class="num price">158.815</td>
+          <td class="num rate">2.786</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="price-pay">
+      <div class="pay-split">
+        <div class="pay-30">
+          <div class="pct">30%</div>
+          <div class="t">Al firmar</div>
+          <p>Anticipo al boleto.</p>
+        </div>
+        <div class="pay-70">
+          <div class="pct">70%</div>
+          <div class="t">En cuotas</div>
+          <p>En pesos ajustados por CAC, la Cámara Argentina de la Construcción. Saldo en 24 cuotas.</p>
+        </div>
+      </div>
+      <div class="pay-steps">
+        <div><div class="k">01</div><div class="t">Boleto</div><p>Reserva y firma con el 30% de anticipo.</p></div>
+        <div><div class="k">02</div><div class="t">Obra</div><p>Cuotas en pesos con ajuste por CAC.</p></div>
+        <div><div class="k">03</div><div class="t">Entrega</div><p>Estimada hacia fines de 2029.</p></div>
+      </div>
+      <p class="plist-note">Valores en USD, vigentes hasta el 1 de diciembre de 2026. USD/m² c/amenities = precio ÷ superficie total con amenities, redondeado al dólar. Los valores podrán ajustarse según variaciones extraordinarias en los costos de obra. Consultar cocheras, bauleras y terrazas privadas.</p>
+    </div>
+  </div>
+  <div class="pf"><span>Precios y forma de pago</span><span>03 / 12</span></div>
+</div>
+
+<!-- resumen -->
+<div data-id="resumen" class="page page--blanco">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Resumen ejecutivo y estructura jurídica</div><span class="iv-tag ">Información confirmada</span></div>
+      <div class="serif-title">Se adquiere una unidad,<br />no una participación.</div>
+      <div class="accent"></div>
+    </div>
+    <div class="iv-rgrid iv-rgrid--res iv-sec">
+      <div class="iv-stat iv-stat--sm"><div class="n"><small>USD</small>101.660</div><div class="l">Inversión mínima</div><div class="s">Monoambiente · 37 m² · precio de lista</div></div>
+      <div class="iv-stat iv-stat--sm"><div class="n">12</div><div class="l">Unidades</div><div class="s">3 por piso · 730 m² vendibles · 6 cocheras</div></div>
+      <div class="iv-stat iv-stat--sm"><div class="n"><small>USD</small>1.734.600</div><div class="l">Costo total estimado</div><div class="s">Terreno: USD 380.000</div></div>
+      <div class="iv-stat iv-stat--sm"><div class="n">2029</div><div class="l">Finalización estimada</div><div class="s">Fines de año · demolición desde marzo de 2027</div></div>
+    </div>
+    <div class="iv-cols c2 iv-sec">
+      <div class="iv-card iv-card--musgo">
+        <div class="iv-label">Qué adquiere el inversor</div>
+        <ul class="iv-list iv-list--sm" style="margin-top:12px;gap:8px;">
+          <li><b>Una unidad inmobiliaria determinada</b> de Ceibo Vidal.</li>
+          <li>Mediante <b>boleto de compraventa</b>, con precio y condiciones de pago pactados.</li>
+        </ul>
+      </div>
+      <div class="iv-card iv-card--dash">
+        <div class="iv-label">Qué no adquiere</div>
+        <ul class="iv-list iv-list--x iv-list--sm" style="margin-top:12px;gap:8px;">
+          <li>Acciones ni participaciones de la sociedad.</li>
+          <li>Un porcentaje del negocio o de sus utilidades.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="iv-sec">
+      <div class="iv-label" style="margin-bottom:12px;">Estructura</div>
+      <div class="iv-flow">
+        <div class="step"><div class="k">Sociedad</div><div class="t">Vidal 3849 SA</div><p>Constituida exclusivamente para este proyecto.</p></div>
+        <div class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4"/></svg></div>
+        <div class="step"><div class="k">Terreno</div><div class="t">Vidal 3849</div><p>Escriturado a nombre de la sociedad.</p></div>
+        <div class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4"/></svg></div>
+        <div class="step"><div class="k">Instrumento</div><div class="t">Boleto de compraventa</div><p>Entre la sociedad y el comprador.</p></div>
+        <div class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4"/></svg></div>
+        <div class="step is-end"><div class="k">Objeto</div><div class="t">Unidad funcional</div><p>Con piso, superficie y precio.</p></div>
+      </div>
+    </div>
+    <table class="iv-facts iv-sec">
+      <colgroup><col style="width:27%;" /><col /></colgroup>
+      <tbody>
+        <tr><td>Proyecto</td><td>Ceibo Vidal · Vidal 3849, Saavedra, CABA. 12 unidades en 4 pisos: en cada uno, un monoambiente, un dos ambientes y un tres ambientes.</td></tr>
+        <tr><td>Retorno potencial</td><td>La diferencia entre el costo de adquisición y el valor de comercialización posterior de la unidad.</td></tr>
+        <tr><td>Respaldo económico</td><td>Terreno de USD 380.000 ya escriturado y capital propio de USD 400.000 aportado, sobre USD 450.000 comprometidos (ver página 10).</td></tr>
+        <tr><td>Situación de la sociedad</td><td>Según los desarrolladores, Vidal 3849 SA no tiene otros proyectos, activos ajenos al desarrollo ni deudas.</td></tr>
+        <tr><td>Escritura</td><td>El boleto no equivale a la escritura traslativa de dominio, que es un acto posterior y distinto.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="pf"><span>Resumen ejecutivo</span><span class="pf-legal">Información sujeta a la documentación contractual definitiva</span><span>04 / 12</span></div>
+</div>
+
+<!-- condiciones -->
+<div data-id="condiciones" class="page">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Condiciones comerciales</div><span class="iv-tag ">Información confirmada</span></div>
+      <div class="serif-title">Modalidades de adquisición</div>
+      <div class="accent"></div>
+    </div>
+    <div class="iv-trio iv-sec--sm">
+      <div class="a"><div class="pct">30%</div><div class="t">Anticipo</div><p>En dólares, al firmar el boleto.</p></div>
+      <div class="b"><div class="pct">70%</div><div class="t">Saldo en cuotas</div><p>Saldo convertido a pesos al firmar y actualizado por CAC. Esquema de referencia: 24 cuotas; puede acordarse una cantidad mayor o menor.</p></div>
+      <div class="c"><div class="pct">4%</div><div class="t">Pago al contado</div><p>Descuento sobre el precio de lista, en unidades y cocheras.</p></div>
+    </div>
+    <div class="iv-sec">
+      <div class="iv-label" style="margin-bottom:12px;">Ejemplo · Monoambiente 1B · 37 m² · Lista USD 101.660</div>
+      <div class="iv-cols c2">
+        <div class="iv-card">
+          <div class="iv-label">Financiada</div>
+          <div class="iv-kv" style="margin-top:12px;">
+            <div><span class="k">Anticipo (30%)<small>En dólares, a la firma</small></span><span class="v is-big">USD 30.498</span></div>
+            <div><span class="k">Saldo a financiar<small>Se convierte a pesos al firmar</small></span><span class="v">USD 71.162</span></div>
+            <div><span class="k">Equivalente inicial por cuota*<small>24 cuotas de referencia</small></span><span class="v">USD 2.965</span></div>
+          </div>
+        </div>
+        <div class="iv-card">
+          <div class="iv-label">Al contado</div>
+          <div class="iv-kv" style="margin-top:12px;">
+            <div><span class="k">Precio de lista</span><span class="v">USD 101.660</span></div>
+            <div><span class="k">Descuento (4%)</span><span class="v">−USD 4.066</span></div>
+            <div><span class="k">Precio final<small>En dólares, a la firma</small></span><span class="v is-big">USD 97.594</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <table class="iv-facts iv-sec">
+      <colgroup><col style="width:27%;" /><col /></colgroup>
+      <tbody>
+        <tr><td>Actualización</td><td>Las cuotas se pagan en pesos y se actualizan por el índice CAC (costo de la construcción). <b>No son cuotas fijas en dólares.</b></td></tr>
+        <tr><td>Cancelación anticipada</td><td>El comprador puede adelantar cuotas o cancelar el saldo en cualquier momento, sin penalidad.</td></tr>
+        <tr><td>Comisión de compra</td><td>Ninguna, si la compra se realiza directamente a la desarrolladora.</td></tr>
+        <tr><td>Gastos de la operación</td><td>Gastos administrativos y de escrituración, e impuestos, los habituales en Argentina, a cargo del comprador.</td></tr>
+      </tbody>
+    </table>
+    <div class="iv-push">
+      <p class="iv-note">* Saldo ÷ 24, al tipo de cambio de conversión inicial y antes de actualizaciones: es solo una referencia. El tipo de cambio de conversión y la fórmula de actualización son los que establezca el boleto. Los importes no incluyen gastos de escrituración ni impuestos.</p>
+    </div>
+  </div>
+  <div class="pf"><span>Condiciones comerciales</span><span class="pf-legal">Información sujeta a la documentación contractual definitiva</span><span>05 / 12</span></div>
+</div>
+
+<!-- mercado -->
+<div data-id="mercado" class="page page--blanco">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Saavedra · Referencias de fines de 2026 y proyección a 2029</div><span class="iv-tag iv-tag--proy">Proyección</span></div>
+      <div class="serif-title">Mercado y escenarios<br />de valorización</div>
+      <div class="accent"></div>
+    </div>
+    <div class="iv-sec">
+      <div class="iv-label" style="margin-bottom:12px;">Hoy · Propiedades terminadas frente a la lista de preventa</div>
+      <table class="iv-table">
+        <colgroup><col style="width:26%;" /><col style="width:12%;" /><col style="width:21%;" /><col style="width:13%;" /><col /></colgroup>
+        <thead><tr><th>Tipología</th><th>Superficie</th><th>Referencia publicada</th><th>USD/m²</th><th>Lista Ceibo Vidal</th></tr></thead>
+        <tbody>
+          <tr><td><span class="u">Monoambiente</span></td><td class="num">37 m²</td><td class="num">USD 110.000</td><td class="num muted-num">2.900</td><td class="num">101.660 a 107.948</td></tr><tr><td><span class="u">Dos ambientes</span></td><td class="num">54 m²</td><td class="num">USD 170.000</td><td class="num muted-num">3.100</td><td class="num">149.564 a 158.815</td></tr><tr><td><span class="u">Tres ambientes</span></td><td class="num">82 m²</td><td class="num">USD 260.000</td><td class="num muted-num">3.200</td><td class="num">234.715 a 249.233</td></tr>
+        </tbody>
+      </table>
+      <p class="iv-note" style="margin-top:12px;">Valores de publicación de propiedades terminadas, relevados por los desarrolladores hacia fines de 2026; no son precios de cierre. La lista de Ceibo Vidal corresponde a la preventa vigente, pisos 1° a 4°. Superficie total propia (cubierta + balcón), sin amenities.</p>
+    </div>
+    <div class="iv-sec--lg">
+      <div class="iv-label" style="margin-bottom:12px;">Hacia fines de 2029 · Valor proyectado por escenario</div>
+      <table class="iv-table">
+        <colgroup><col style="width:22%;" /><col style="width:18%;" /><col /><col /><col /></colgroup>
+        <thead><tr><th>Escenario</th><th>USD/m²</th><th>Mono<br />37 m²</th><th>2 ambientes<br />54 m²</th><th>3 ambientes<br />82 m²</th></tr></thead>
+        <tbody>
+          <tr><td><span class="dot  iv-dot"></span><span class="u">Conservador</span></td><td class="num is-strong">3.020</td><td class="num">USD 111.740</td><td class="num">USD 163.080</td><td class="num">USD 247.640</td></tr><tr><td><span class="dot e2 iv-dot"></span><span class="u">Intermedio</span></td><td class="num is-strong">3.255</td><td class="num">USD 120.435</td><td class="num">USD 175.770</td><td class="num">USD 266.910</td></tr><tr><td><span class="dot e3 iv-dot"></span><span class="u">Optimista</span></td><td class="num is-strong">3.490</td><td class="num">USD 129.130</td><td class="num">USD 188.460</td><td class="num">USD 286.180</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="iv-cols c2 iv-sec--lg" style="gap:30px;">
+      <div>
+        <div class="iv-label">Qué son los escenarios</div>
+        <ul class="iv-list iv-list--sm" style="margin-top:12px;gap:8px;">
+          <li><b>Hipótesis propias de Raíces</b>, utilizadas para modelar resultados posibles.</li>
+          <li>No surgen de un informe público único ni son predicciones oficiales de terceros.</li>
+          <li><b>No son valores de venta asegurados.</b></li>
+        </ul>
+      </div>
+      <div>
+        <div class="iv-label">Cómo se aplican</div>
+        <ul class="iv-list iv-list--sm" style="margin-top:12px;gap:8px;">
+          <li>El mismo USD/m² para las tres tipologías, sobre la <b>superficie total propia</b> (sin amenities). Valores del piso 1°; los pisos superiores se ajustan en la misma proporción que la lista.</li>
+          <li>La diferencia frente a la referencia varía según tipología, piso y modalidad de pago.</li>
+          <li>El escenario conservador (USD 3.020/m²) queda por debajo de la referencia actual de dos ambientes y tres ambientes (USD 3.100 y USD 3.200/m²).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="pf"><span>Mercado y valorización</span><span class="pf-legal">Escenarios ilustrativos, no garantizados · Antes de impuestos y otros gastos</span><span>06 / 12</span></div>
+</div>
+
+<!-- rentabilidad -->
+<div data-id="rentabilidad" class="page">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Caso principal · Monoambiente 1B · 37 m² · Piso 1°</div><span class="iv-tag iv-tag--proy">Proyección</span></div>
+      <div class="serif-title">Rentabilidad proyectada</div>
+      <div class="accent"></div>
+    </div>
+    <div class="iv-rgrid c4 iv-sec">
+      <div class="iv-stat iv-stat--sm"><div class="n"><small>USD</small>101.660</div><div class="l">Precio de lista</div><div class="s">Preventa vigente</div></div>
+      <div class="iv-stat iv-stat--sm"><div class="n"><small>USD</small>97.594</div><div class="l">Capital invertido</div><div class="s">Contado, con 4% de descuento</div></div>
+      <div class="iv-stat iv-stat--sm"><div class="n"><small>USD</small>2.638<i>/m²</i></div><div class="l">Costo efectivo</div><div class="s">Sobre 37 m² totales</div></div>
+      <div class="iv-stat iv-stat--sm"><div class="n">3<i>años</i></div><div class="l">Horizonte</div><div class="s">Venta a fines de 2029</div></div>
+    </div>
+    <table class="iv-table iv-table--tight iv-sec">
+      <colgroup><col style="width:36%;" /><col /><col /><col /></colgroup>
+      <thead><tr><th>Compra al contado · 3 años</th><th><span class="dot "></span>Conservador</th><th><span class="dot e2"></span>Intermedio</th><th><span class="dot e3"></span>Optimista</th></tr></thead>
+      <tbody>
+        <tr><td>Precio de reventa por m²</td><td class="num ">USD 3.020</td><td class="num ">USD 3.255</td><td class="num ">USD 3.490</td></tr>
+        <tr><td>Valor proyectado de reventa</td><td class="num ">USD 111.740</td><td class="num ">USD 120.435</td><td class="num ">USD 129.130</td></tr>
+        <tr><td>Capital invertido</td><td class="num ">USD 97.594</td><td class="num ">USD 97.594</td><td class="num ">USD 97.594</td></tr>
+        <tr><td>Ganancia bruta</td><td class="num ">USD 14.146</td><td class="num ">USD 22.841</td><td class="num ">USD 31.536</td></tr>
+        <tr class="is-key"><td>Retorno total bruto</td><td class="num ">14,49%</td><td class="num ">23,40%</td><td class="num ">32,31%</td></tr>
+        <tr class="is-key"><td>Retorno bruto anualizado (3 años)</td><td class="num ">4,62%</td><td class="num ">7,26%</td><td class="num ">9,78%</td></tr>
+        <tr class="is-sub"><td>Comisión de reventa (4%)</td><td class="num ">USD 4.470</td><td class="num ">USD 4.817</td><td class="num ">USD 5.165</td></tr>
+        <tr><td>Ganancia después de comisión</td><td class="num ">USD 9.676</td><td class="num ">USD 18.024</td><td class="num ">USD 26.371</td></tr>
+        <tr class="is-key"><td>Retorno después de comisión</td><td class="num ">9,91%</td><td class="num ">18,47%</td><td class="num ">27,02%</td></tr>
+      </tbody>
+    </table>
+    <div class="iv-sec">
+      <div class="iv-label" style="margin-bottom:14px;">Capital invertido y valor proyectado de reventa</div>
+      <div class="iv-hbars">
+        <div class="iv-hbar base"><div class="nm">Capital invertido</div><div class="tr"><div class="cap" style="width:58.95%;"></div><div class="lab">USD 97.594</div></div></div>
+        <div class="iv-hbar "><div class="nm">Conservador</div><div class="tr"><div class="cap" style="width:58.95%;"></div><div class="gain" style="width:8.54%;"></div><div class="lab">USD 111.740<small>+14.146</small></div></div></div><div class="iv-hbar e2"><div class="nm">Intermedio</div><div class="tr"><div class="cap" style="width:58.95%;"></div><div class="gain" style="width:13.80%;"></div><div class="lab">USD 120.435<small>+22.841</small></div></div></div><div class="iv-hbar e3"><div class="nm">Optimista</div><div class="tr"><div class="cap" style="width:58.95%;"></div><div class="gain" style="width:19.05%;"></div><div class="lab">USD 129.130<small>+31.536</small></div></div></div>
+      </div>
+    </div>
+    <div class="iv-push">
+      <p class="iv-note"><b>Retorno total</b> = (reventa − capital) ÷ capital. <b>Anualizado</b> = (reventa ÷ capital)<sup>1/3</sup> − 1. Reventa = 37 m² totales (cubierto + balcón, sin amenities) × USD/m² del escenario. La comisión de 4% aplica si se contrata a Raíces para la reventa. Resultados antes de impuestos, gastos de escrituración y otros costos de transferencia; las rentabilidades no están garantizadas.</p>
+      <p class="iv-note">Para la modalidad financiada no se presenta una tasa en dólares: depende de la evolución del CAC, del tipo de cambio y del calendario de pagos.</p>
+    </div>
+  </div>
+  <div class="pf"><span>Rentabilidad proyectada</span><span class="pf-legal">Escenarios ilustrativos, no garantizados · Antes de impuestos y otros gastos</span><span>07 / 12</span></div>
+</div>
+
+<!-- comparativa -->
+<div data-id="comparativa" class="page page--blanco">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Las doce unidades · compra al contado · 3 años</div><span class="iv-tag iv-tag--proy">Proyección</span></div>
+      <div class="serif-title">Comparativa por unidad</div>
+      <div class="accent"></div>
+    </div>
+    <p class="iv-lead" style="margin-top:14px;max-width:none;font-size:14.5px;">Mismas hipótesis para las doce unidades, con el USD/m² de cada escenario ajustado por piso en la misma proporción que la lista de precios. Cada celda muestra el retorno total bruto y, debajo, el retorno después de la comisión de reventa del 4%.</p>
+    <table class="iv-table iv-table--tight" style="margin-top:14px;">
+      <colgroup><col style="width:17%;" /><col style="width:14%;" /><col style="width:13%;" /><col style="width:18.67%;" /><col style="width:18.67%;" /><col style="width:18.67%;" /></colgroup>
+      <thead>
+        <tr><th>Unidad</th><th>Contado<br />USD</th><th>Reventa<br />interm.</th><th><span class="dot "></span>Conservador</th><th><span class="dot e2"></span>Intermedio</th><th><span class="dot e3"></span>Optimista</th></tr>
+      </thead>
+      <tbody><tr class="is-group"><td colspan="6">Monoambiente · 37 m² · Unidad B</td></tr><tr>
+          <td><span class="u">1B</span> · Piso 1°</td>
+          <td class="num">97.594</td>
+          <td class="num muted-num">120.435</td>
+          <td class="num dual"><span class="g">14,5%</span><span class="n">9,9%</span></td><td class="num dual"><span class="g">23,4%</span><span class="n">18,5%</span></td><td class="num dual"><span class="g">32,3%</span><span class="n">27,0%</span></td>
+        </tr><tr>
+          <td><span class="u">2B</span> · Piso 2°</td>
+          <td class="num">99.606</td>
+          <td class="num muted-num">122.918</td>
+          <td class="num dual"><span class="g">14,5%</span><span class="n">9,9%</span></td><td class="num dual"><span class="g">23,4%</span><span class="n">18,5%</span></td><td class="num dual"><span class="g">32,3%</span><span class="n">27,0%</span></td>
+        </tr><tr>
+          <td><span class="u">3B</span> · Piso 3°</td>
+          <td class="num">101.618</td>
+          <td class="num muted-num">125.401</td>
+          <td class="num dual"><span class="g">14,5%</span><span class="n">9,9%</span></td><td class="num dual"><span class="g">23,4%</span><span class="n">18,5%</span></td><td class="num dual"><span class="g">32,3%</span><span class="n">27,0%</span></td>
+        </tr><tr>
+          <td><span class="u">4B</span> · Piso 4°</td>
+          <td class="num">103.630</td>
+          <td class="num muted-num">127.884</td>
+          <td class="num dual"><span class="g">14,5%</span><span class="n">9,9%</span></td><td class="num dual"><span class="g">23,4%</span><span class="n">18,5%</span></td><td class="num dual"><span class="g">32,3%</span><span class="n">27,0%</span></td>
+        </tr><tr class="is-group"><td colspan="6">Dos ambientes · 54 m² · Unidad C</td></tr><tr>
+          <td><span class="u">1C</span> · Piso 1°</td>
+          <td class="num">143.581</td>
+          <td class="num muted-num">175.770</td>
+          <td class="num dual"><span class="g">13,6%</span><span class="n">9,0%</span></td><td class="num dual"><span class="g">22,4%</span><span class="n">17,5%</span></td><td class="num dual"><span class="g">31,3%</span><span class="n">26,0%</span></td>
+        </tr><tr>
+          <td><span class="u">2C</span> · Piso 2°</td>
+          <td class="num">146.542</td>
+          <td class="num muted-num">179.394</td>
+          <td class="num dual"><span class="g">13,6%</span><span class="n">9,0%</span></td><td class="num dual"><span class="g">22,4%</span><span class="n">17,5%</span></td><td class="num dual"><span class="g">31,3%</span><span class="n">26,0%</span></td>
+        </tr><tr>
+          <td><span class="u">3C</span> · Piso 3°</td>
+          <td class="num">149.503</td>
+          <td class="num muted-num">183.019</td>
+          <td class="num dual"><span class="g">13,6%</span><span class="n">9,0%</span></td><td class="num dual"><span class="g">22,4%</span><span class="n">17,5%</span></td><td class="num dual"><span class="g">31,3%</span><span class="n">26,0%</span></td>
+        </tr><tr>
+          <td><span class="u">4C</span> · Piso 4°</td>
+          <td class="num">152.462</td>
+          <td class="num muted-num">186.642</td>
+          <td class="num dual"><span class="g">13,6%</span><span class="n">9,0%</span></td><td class="num dual"><span class="g">22,4%</span><span class="n">17,5%</span></td><td class="num dual"><span class="g">31,3%</span><span class="n">26,0%</span></td>
+        </tr><tr class="is-group"><td colspan="6">Tres ambientes · 82 m² · Unidad A</td></tr><tr>
+          <td><span class="u">1A</span> · Piso 1°</td>
+          <td class="num">225.326</td>
+          <td class="num muted-num">266.910</td>
+          <td class="num dual"><span class="g">9,9%</span><span class="n">5,5%</span></td><td class="num dual"><span class="g">18,5%</span><span class="n">13,7%</span></td><td class="num dual"><span class="g">27,0%</span><span class="n">21,9%</span></td>
+        </tr><tr>
+          <td><span class="u">2A</span> · Piso 2°</td>
+          <td class="num">229.972</td>
+          <td class="num muted-num">272.413</td>
+          <td class="num dual"><span class="g">9,9%</span><span class="n">5,5%</span></td><td class="num dual"><span class="g">18,5%</span><span class="n">13,7%</span></td><td class="num dual"><span class="g">27,0%</span><span class="n">21,9%</span></td>
+        </tr><tr>
+          <td><span class="u">3A</span> · Piso 3°</td>
+          <td class="num">234.618</td>
+          <td class="num muted-num">277.917</td>
+          <td class="num dual"><span class="g">9,9%</span><span class="n">5,5%</span></td><td class="num dual"><span class="g">18,5%</span><span class="n">13,7%</span></td><td class="num dual"><span class="g">27,0%</span><span class="n">21,9%</span></td>
+        </tr><tr>
+          <td><span class="u">4A</span> · Piso 4°</td>
+          <td class="num">239.264</td>
+          <td class="num muted-num">283.419</td>
+          <td class="num dual"><span class="g">9,9%</span><span class="n">5,5%</span></td><td class="num dual"><span class="g">18,5%</span><span class="n">13,7%</span></td><td class="num dual"><span class="g">27,0%</span><span class="n">21,9%</span></td>
+        </tr></tbody>
+    </table>
+    <div class="iv-push">
+      <p class="iv-note">Retorno total a 3 años sobre el precio al contado (lista con 4% de descuento, página 3). El USD/m² de cada escenario es el del piso 1° y sube en los pisos superiores como la lista: por eso el retorno es igual en todos los pisos de una tipología. Antes de impuestos y otros gastos; no garantizado. Disponibilidad sujeta a confirmación comercial.</p>
+    </div>
+  </div>
+  <div class="pf"><span>Comparativa por unidad</span><span class="pf-legal">Escenarios ilustrativos, no garantizados · Antes de impuestos y otros gastos</span><span>08 / 12</span></div>
+</div>
+
+<!-- capital -->
+<div data-id="capital" class="page">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Alternativas de adquisición</div><span class="iv-tag iv-tag--proy">Proyección</span></div>
+      <div class="serif-title">Con USD 300.000</div>
+      <div class="accent"></div>
+    </div>
+    <p class="iv-lead" style="margin-top:14px;">Tres combinaciones al contado con los precios de la lista vigente. Son ejemplos teóricos; la disponibilidad está sujeta a confirmación comercial.</p>
+    <div class="iv-sec--sm"><div class="iv-combo">
+        <div>
+          <div class="nm">Dos tipologías</div>
+          <div class="idea">Un monoambiente y un dos ambientes · 91 m²</div>
+          <div class="units"><span>1B</span><span>1C</span></div>
+          <div class="rem-note">El remanente admite hasta 2 cocheras al contado.</div>
+        </div>
+        <div>
+          <div class="iv-use">
+            <div class="bar"><i style="width:80.39%;"></i></div>
+            <div class="lg"><div>Capital utilizado<b>USD 241.175</b></div><div>Capital remanente<b>USD 58.825</b></div></div>
+          </div>
+          <div class="iv-ret">
+            <div><div class="e"><span class="iv-dot "></span>Conservador</div><div class="r">14,0%</div><div class="c">9,4% con comisión</div></div><div><div class="e"><span class="iv-dot e2"></span>Intermedio</div><div class="r">22,8%</div><div class="c">17,9% con comisión</div></div><div><div class="e"><span class="iv-dot e3"></span>Optimista</div><div class="r">31,7%</div><div class="c">26,4% con comisión</div></div>
+          </div>
+        </div>
+      </div><div class="iv-combo">
+        <div>
+          <div class="nm">Una unidad mayor</div>
+          <div class="idea">Un tres ambientes al frente · 82 m²</div>
+          <div class="units"><span>1A</span></div>
+          <div class="rem-note">El remanente admite hasta 3 cocheras al contado.</div>
+        </div>
+        <div>
+          <div class="iv-use">
+            <div class="bar"><i style="width:75.11%;"></i></div>
+            <div class="lg"><div>Capital utilizado<b>USD 225.326</b></div><div>Capital remanente<b>USD 74.674</b></div></div>
+          </div>
+          <div class="iv-ret">
+            <div><div class="e"><span class="iv-dot "></span>Conservador</div><div class="r">9,9%</div><div class="c">5,5% con comisión</div></div><div><div class="e"><span class="iv-dot e2"></span>Intermedio</div><div class="r">18,5%</div><div class="c">13,7% con comisión</div></div><div><div class="e"><span class="iv-dot e3"></span>Optimista</div><div class="r">27,0%</div><div class="c">21,9% con comisión</div></div>
+          </div>
+        </div>
+      </div><div class="iv-combo">
+        <div>
+          <div class="nm">Tres monoambientes</div>
+          <div class="idea">Tres unidades de menor ticket · 111 m²</div>
+          <div class="units"><span>1B</span><span>2B</span><span>3B</span></div>
+          <div class="rem-note">Sin remanente para gastos, impuestos ni cocheras.</div>
+        </div>
+        <div>
+          <div class="iv-use">
+            <div class="bar"><i style="width:99.61%;"></i></div>
+            <div class="lg"><div>Capital utilizado<b>USD 298.818</b></div><div>Capital remanente<b>USD 1.182</b></div></div>
+          </div>
+          <div class="iv-ret">
+            <div><div class="e"><span class="iv-dot "></span>Conservador</div><div class="r">14,5%</div><div class="c">9,9% con comisión</div></div><div><div class="e"><span class="iv-dot e2"></span>Intermedio</div><div class="r">23,4%</div><div class="c">18,5% con comisión</div></div><div><div class="e"><span class="iv-dot e3"></span>Optimista</div><div class="r">32,3%</div><div class="c">27,0% con comisión</div></div>
+          </div>
+        </div>
+      </div></div>
+    <div class="iv-sec">
+      <div class="iv-head-row" style="margin-bottom:12px;"><div class="iv-label">Cocheras</div><span class="iv-tag ">Información confirmada</span></div>
+      <div class="iv-rgrid c3">
+        <div class="iv-stat iv-stat--sm"><div class="n">6</div><div class="l">Comercializables</div></div>
+        <div class="iv-stat iv-stat--sm"><div class="n"><small>USD</small>25.000</div><div class="l">Precio de referencia</div></div>
+        <div class="iv-stat iv-stat--sm"><div class="n"><small>USD</small>24.000</div><div class="l">Al contado (−4%)</div></div>
+      </div>
+    </div>
+    <div class="iv-push">
+      <p class="iv-note">Retorno total bruto a 3 años sobre el capital utilizado en unidades; debajo, el retorno después de la comisión de reventa del 4%. Resultados antes de impuestos y otros gastos. No se proyecta valorización para las cocheras.</p>
+    </div>
+  </div>
+  <div class="pf"><span>Alternativas con USD 300.000</span><span class="pf-legal">Escenarios ilustrativos, no garantizados · Antes de impuestos y otros gastos</span><span>09 / 12</span></div>
+</div>
+
+<!-- solidez -->
+<div data-id="solidez" class="page page--blanco">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Solidez económica y estrategia de financiación</div><span class="iv-tag ">Información confirmada</span></div>
+      <div class="serif-title is-long">Presupuesto, capital propio<br />y financiación</div>
+      <div class="accent"></div>
+    </div>
+    <div class="iv-cols c2 iv-sec" style="gap:34px;">
+      <div>
+        <div class="iv-label">Presupuesto total estimado</div>
+        <div class="iv-stat iv-stat--lg" style="margin-top:10px;"><div class="n"><small>USD</small>1.734.600</div></div>
+        <div class="iv-stack iv-stack--light" style="margin-top:16px;height:30px;"><i class="s1" style="width:21.91%;"></i><i class="s2" style="flex:1;"></i></div>
+        <table class="iv-mini" style="margin-top:10px;">
+          <tbody>
+            <tr><td>Terreno, escriturado<small>21,9% del total</small></td><td class="num">USD 380.000</td></tr>
+            <tr><td>Resto del desarrollo<small>Incluye 8% de reserva para imprevistos</small></td><td class="num">USD 1.354.600</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="iv-label">Capital propio de los desarrolladores</div>
+        <div class="iv-stat iv-stat--lg" style="margin-top:10px;"><div class="n"><small>USD</small>400.000</div></div>
+        <div class="iv-stack iv-stack--light" style="margin-top:16px;height:30px;"><i class="s1" style="width:88.89%;"></i><i class="s2" style="flex:1;"></i></div>
+        <table class="iv-mini" style="margin-top:10px;">
+          <tbody>
+            <tr><td>Ya aportado<small>88,9% de lo comprometido</small></td><td class="num">USD 400.000</td></tr>
+            <tr><td>Comprometido<small>3 socios · USD 150.000 cada uno</small></td><td class="num">USD 450.000</td></tr>
+            <tr><td>Pendiente de aportar</td><td class="num">USD 50.000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="iv-sec--lg">
+      <div class="iv-label" style="margin-bottom:12px;">Cómo se financia la obra</div>
+      <div class="iv-rgrid c3">
+        <div><div class="k">01</div><div class="t">Capital propio</div><p>Aportes de los desarrolladores.</p></div>
+        <div><div class="k">02</div><div class="t">Preventa</div><p>Anticipos y cuotas de las unidades vendidas.</p></div>
+        <div><div class="k">03</div><div class="t">Venta progresiva</div><p>Comercialización a medida que avanza la obra.</p></div>
+      </div>
+      <div class="iv-cols c2" style="margin-top:22px;gap:30px;align-items:center;">
+        <div class="iv-stat iv-stat--md"><div class="n"><small>USD</small>200.000</div><div class="l">Caja inicial requerida</div><div class="s">Aproximadamente, <b style="font-weight:600;color:var(--ink);">efectivamente cobrados</b>, para materiales, proveedores y primeras etapas de obra.</div></div>
+        <div>
+          <div class="iv-label" style="margin-bottom:8px;">Superficie vendible · 730 m²</div>
+          <div class="iv-stack iv-stack--light" style="height:38px;"><i class="s1" style="width:57.53%;">57,5%</i><i class="s2" style="flex:1;">42,5%</i></div>
+          <div class="iv-stack-lg iv-stack-lg--light" style="grid-template-columns:57.53% 1fr;">
+            <div><div class="v" style="font-size:20px;">420 m²</div><div class="l">A vender para financiar la obra</div></div>
+            <div style="padding-left:12px;"><div class="v" style="font-size:20px;">310 m²</div><div class="l">Reservados para etapas posteriores</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="iv-push">
+      <p class="iv-note">Los desarrolladores prevén realizar aportes propios adicionales para sostener la continuidad de la obra ante eventuales demoras en las ventas; <b>esos aportes no constituyen una garantía financiera ni una financiación ilimitada</b>. La venta de aproximadamente 420 m² es una planificación financiera: no demuestra que la totalidad de los costos futuros esté cubierta. Los precios de las unidades restantes podrán actualizarse según avance de obra, costos y condiciones de mercado.</p>
+    </div>
+  </div>
+  <div class="pf"><span>Solidez económica</span><span class="pf-legal">Importes estimados, informados por los desarrolladores</span><span>10 / 12</span></div>
+</div>
+
+<!-- liquidez -->
+<div data-id="liquidez" class="page">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Liquidez, estrategias de salida y riesgos</div></div>
+      <div class="serif-title">Salidas y riesgos</div>
+      <div class="accent"></div>
+    </div>
+    <table class="iv-alt iv-sec--sm">
+      <colgroup><col style="width:27%;" /><col /></colgroup>
+      <tbody>
+        <tr><td><b>Cesión del boleto</b><span>Durante la obra</span></td><td>El comprador cede el boleto a un tercero, con <b>autorización de Vidal 3849 SA</b>. El precio lo acuerdan las partes según el mercado; no se garantiza la existencia de un comprador ni un plazo.</td></tr>
+        <tr><td><b>Reventa de la unidad terminada</b><span>Al finalizar el desarrollo</span></td><td>Gestión directa, mediante una inmobiliaria de elección del propietario o a través de Raíces, con una comisión del 4% sobre el precio de venta.</td></tr>
+        <tr><td><b>Conservación</b><span>Largo plazo</span></td><td>Activo patrimonial, uso propio o alquiler. Esta carpeta no incluye estimaciones de renta.</td></tr>
+        <tr class="is-alt"><td><b>Recompra por la sociedad</b><span>Solo excepcional</span></td><td>Vidal 3849 SA puede evaluarla de forma individual y sujeta a la disponibilidad de caja del desarrollo. <b>No es una obligación contractual ni una garantía de liquidez.</b> Se calcularía solo sobre los importes efectivamente aportados, actualizados por CAC; no sobre el valor comercial de la unidad. Fórmula, moneda y liquidación: según la documentación contractual.</td></tr>
+      </tbody>
+    </table>
+    <div class="iv-card iv-card--dash iv-sec--sm" style="padding:14px 20px;">
+      <p class="iv-p" style="font-size:13.5px;"><b style="color:var(--ink);font-weight:600;">Durante la obra no se distribuyen utilidades ni se pagan intereses al comprador.</b> El resultado se concreta al comercializar la unidad.</p>
+    </div>
+    <div class="iv-sec">
+      <div class="iv-label" style="margin-bottom:6px;">Principales riesgos</div>
+      <ol class="iv-risk2"><li><i>01</i><div><b>Precios de mercado</b><span>Pueden diferir de las referencias y de los escenarios.</span></div></li><li><i>02</i><div><b>Costos de construcción</b><span>Y evolución del CAC, que actualiza las cuotas.</span></div></li><li><i>03</i><div><b>Tipo de cambio</b><span>Incide en el costo en dólares de la modalidad financiada.</span></div></li><li><i>04</i><div><b>Plazos de obra</b><span>Son estimados y pueden modificarse.</span></div></li><li><i>05</i><div><b>Compradores</b><span>Su existencia al momento de revender no está asegurada.</span></div></li><li><i>06</i><div><b>Liquidez</b><span>Una unidad en construcción no se realiza de inmediato.</span></div></li><li><i>07</i><div><b>Gastos e impuestos</b><span>No están incluidos en los cálculos.</span></div></li><li><i>08</i><div><b>Demoras</b><span>Sus efectos son los que establezca la documentación contractual.</span></div></li></ol>
+    </div>
+    <div class="iv-push">
+      <p class="iv-note"><b>Las rentabilidades proyectadas son ilustrativas y no están garantizadas.</b> Los elementos de respaldo del proyecto (terreno escriturado, sociedad exclusiva, capital propio, reserva del 8% para imprevistos) contribuyen a su planificación y no eliminan los riesgos. Se recomienda evaluar cada operación con asesoramiento legal, contable e impositivo propio.</p>
+    </div>
+  </div>
+  <div class="pf"><span>Liquidez y riesgos</span><span class="pf-legal">Información sujeta a la documentación contractual definitiva</span><span>11 / 12</span></div>
+</div>
+
+<!-- cierre -->
+<div data-id="cierre" class="page page--blanco">
+  <div class="ph"><div class="logo"><img class="logo-mark" src="assets/raices_logo_texto_carbon.png" alt="Raíces Developers" /></div><span class="pid">Ceibo Vidal</span></div>
+  <div class="iv">
+    <div class="iv-head">
+      <div class="iv-head-row"><div class="kicker">Equipo desarrollador, cronograma y contacto</div></div>
+      <div class="serif-title">Quiénes y cuándo</div>
+      <div class="accent"></div>
+    </div>
+    <div class="iv-sec--sm">
+      <div class="iv-label" style="margin-bottom:6px;">Cronograma estimado</div>
+      <table class="iv-facts iv-facts--when">
+        <colgroup><col style="width:21%;" /><col style="width:33%;" /><col /></colgroup>
+        <tbody><tr><td class="when">Fines de 2026</td><td><b>Terreno escriturado y preventa en curso</b></td><td>Planos presentados ante la Ciudad; documentación en trámite desde aproximadamente octubre de 2026.</td></tr><tr><td class="when">Marzo de 2027</td><td><b>Demolición</b></td><td>Inicio estimado, sujeto a las autorizaciones correspondientes.</td></tr><tr><td class="when">2027 – 2029</td><td><b>Construcción y comercialización progresiva</b></td><td>Plazos estimados, sujetos al avance de obra.</td></tr><tr><td class="when">Fines de 2029</td><td><b>Finalización y entrega</b></td><td>Estimada. Horizonte de referencia de las proyecciones de reventa.</td></tr></tbody>
+      </table>
+      <div class="iv-moments" style="margin-top:14px;"><div>Finalización de obra</div><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4"/></svg><div>Entrega</div><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4"/></svg><div>Escrituración</div><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4"/></svg><div>Reventa efectiva</div></div>
+      <p class="iv-note" style="margin-top:10px;border-top:none;padding-top:0;">Son cuatro momentos que pueden no coincidir. Las condiciones aplicables ante demoras son las que establezca la documentación contractual.</p>
+    </div>
+    <div class="iv-sec">
+      <div class="iv-label" style="margin-bottom:10px;">Equipo desarrollador</div>
+      <div class="iv-teamgrid iv-card--ink"><div><div class="lg"><img src="assets/raices_logo_texto_caliza.png" alt="Raíces Desarrollos" style="height:25px;" /></div><div class="role">Ejecución cotidiana del proyecto</div><p>Gestión del desarrollo, administración, coordinación de la construcción, comercialización y seguimiento operativo.</p></div><div><div class="lg"><img src="assets/partners/gyd-wordmark-caliza.png" alt="GyD Developers" style="height:29px;" /></div><div class="role">Acompañamiento estratégico y directivo</div><p>Aporta experiencia en desarrollo inmobiliario, toma de decisiones, proveedores y contratistas.</p></div><div><div class="lg"><img src="assets/partners/daimar-developers-caliza.png" alt="Daimar Developers" style="height:19px;" /></div><div class="role">Acompañamiento estratégico y directivo</div><p>Aporta experiencia en desarrollo inmobiliario, proveedores, contratistas y toma de decisiones.</p></div><div><div class="lg"><div class="txt">SGA<small>Arquitectos</small></div></div><div class="role">Proyecto arquitectónico</div><p>Estudio de arquitectura responsable del proyecto arquitectónico de Ceibo Vidal.</p></div></div>
+      <p class="iv-note" style="margin-top:12px;border-top:none;padding-top:0;">Antecedentes de GyD Developers y Daimar Developers: <a href="https://www.gddevelopers.com/home">gddevelopers.com</a> · <a href="https://www.daimardevelopers.com/">daimardevelopers.com</a>. Su acompañamiento no constituye un aval ni una garantía financiera de las obligaciones de Vidal 3849 SA.</p>
+    </div>
+    <div class="iv-contact iv-sec iv-push">
+      <div>
+        <div class="kicker kicker--arena">Contacto</div>
+        <div class="iv-contact-t">Unidades disponibles, modalidades de pago y condiciones de cada operación.</div>
+      </div>
+      <div>
+        <a class="wa" href="https://wa.me/5491136994200"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><div><div class="num">+54 11 3699-4200</div></div></a>
+        <div class="close-links">
+          <a href="https://www.raices.dev"><span>Web</span><b>raices.dev</b></a>
+          <a href="https://www.instagram.com/raices.dev/"><span>Instagram</span><b>@raices.dev</b></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pf"><span>Equipo y contacto</span><span class="pf-legal">Plazos estimados, sujetos a autorizaciones y avance de obra</span><span>12 / 12</span></div>
+</div>
+
+<script>
+(function () {
+  if (!new URLSearchParams(location.search).has("qa")) return;
+  var MEDIA = ".iv-close-hero, .cover-hero, .loc-shot, .loc-map-frame, .iv-photo, .tipo-thumb, .iv-case-img";
+  window.addEventListener("load", function () {
+    Promise.all([
+      document.fonts.load('500 16px "M PLUS U"', "Aa1"),
+      document.fonts.load("500 16px Montserrat", "Aa1"),
+    ]).catch(function () { return [[], []]; }).then(function (ff) {
+      var okFace = function (l) { return l.length > 0 && l.every(function (f) { return f.status === "loaded"; }); };
+      var out = {
+        fonts: { mplus: okFace(ff[0]), montserrat: okFace(ff[1]) },
+        images: [], pages: []
+      };
+      document.querySelectorAll("img").forEach(function (im) {
+        if (!im.complete || !im.naturalWidth) out.images.push(im.getAttribute("src") || im.getAttribute("data-render") || "(sin src)");
+      });
+      document.querySelectorAll(".page").forEach(function (p, i) {
+        var pr = p.getBoundingClientRect();
+        var pf = p.querySelector(".pf");
+        var limit = pf ? pf.getBoundingClientRect().top : pr.bottom;
+        var issues = [];
+        p.querySelectorAll("*").forEach(function (el) {
+          if (el.closest(".pf") || el.closest(MEDIA)) return;
+          var leaf = el.children.length === 0 || el.tagName === "TABLE" || el.tagName === "IMG";
+          if (!leaf) return;
+          var r = el.getBoundingClientRect();
+          if (!r.width || !r.height) return;
+          var name = el.tagName.toLowerCase() + (el.className && el.className.baseVal === undefined ? "." + String(el.className).trim().split(/\s+/).join(".") : "");
+          var txt = (el.textContent || "").trim().slice(0, 40);
+          if (r.bottom > limit + 0.5) issues.push({ tipo: "invade-pie", el: name, txt: txt, exceso: Math.round(r.bottom - limit) });
+          if (r.right > pr.right + 0.5 || r.left < pr.left - 0.5) issues.push({ tipo: "fuera-de-pagina", el: name, txt: txt });
+          if (el.tagName !== "IMG" && el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).overflow !== "visible") issues.push({ tipo: "texto-recortado", el: name, txt: txt });
+        });
+        p.querySelectorAll(".iv, .iv-card, .iv-rgrid > *, .iv-table, .iv-flow .step").forEach(function (el) {
+          var r = el.getBoundingClientRect();
+          var cs = getComputedStyle(el);
+          var innerRight = r.right - parseFloat(cs.paddingRight || 0);
+          el.querySelectorAll(":scope > *, :scope > * > *").forEach(function (c) {
+            var cr = c.getBoundingClientRect();
+            if (cr.width && cr.right > r.right + 1) issues.push({ tipo: "desborde-horizontal", el: (c.className || c.tagName), txt: (c.textContent || "").trim().slice(0, 40), exceso: Math.round(cr.right - r.right) });
+          });
+        });
+        out.pages.push({ n: i + 1, id: p.getAttribute("data-id"), issues: issues });
+      });
+      var pre = document.createElement("pre");
+      pre.id = "qa-report";
+      pre.textContent = JSON.stringify(out);
+      document.body.appendChild(pre);
+    });
+  });
+})();</script>
+</body>
+</html>
