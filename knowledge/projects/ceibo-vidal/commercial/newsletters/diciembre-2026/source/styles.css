@@ -1,7 +1,7 @@
 /* Propuesta A · pieza de 800 × 1440 px (JPG para WhatsApp y PDF).
    Evolución de la última versión de diciembre: titular centrado sobre Carbón, fachada a sangre sin textos
    encima, franja verde de WhatsApp y pie centrado como en noviembre.
-   Alturas (suman 1440): encabezado 84 · titular 168 · fachada 840 · información 116 · franja 100 · pie 132.
+   Alturas (suman 1440): encabezado 84 · titular 148 · fachada 840 · información 116 · franja 100 · pie 152.
    Los cuerpos están pensados para leerse en un teléfono, donde la pieza se ve a ~47 % de su tamaño. */
 @font-face{font-family:'Montserrat';font-weight:300 700;src:url(../../../instagram/fonts/montserrat-400.woff2) format('woff2');}
 @font-face{font-family:'M PLUS U';font-weight:300 700;src:url(../../../instagram/fonts/mplus-u-400.woff2) format('woff2');}
@@ -26,8 +26,8 @@ img{display:block}
 .cab-dir span{display:block;margin-top:8px;font-weight:500;font-size:12px;letter-spacing:.3em;margin-right:-.3em;color:var(--caliza)}
 
 /* Titular (sobre Carbón, sin tocar el render) y fachada a sangre */
-.hero{height:1008px}
-.tit{height:168px;padding-top:18px;text-align:center;font-family:'M PLUS U',Montserrat,sans-serif;font-weight:300;font-size:52px;line-height:62px;letter-spacing:-.012em}
+.hero{height:988px}
+.tit{height:148px;padding-top:18px;text-align:center;font-family:'M PLUS U',Montserrat,sans-serif;font-weight:300;font-size:52px;line-height:62px;letter-spacing:-.012em}
 .tit span{display:block;white-space:nowrap}
 .tit .verde{color:var(--hoja)}
 .fachada{position:relative;height:840px;overflow:hidden}
@@ -39,8 +39,8 @@ img{display:block}
 /* Información comercial: acompaña al titular, un escalón por debajo. Sube sobre el tramo fundido del render. */
 .info{position:relative;flex:1 1 auto;margin-top:-28px;padding:0 var(--margen);text-align:center}
 .gancho{font-family:'M PLUS U',Montserrat,sans-serif;font-weight:300;font-size:31px;line-height:38px;letter-spacing:-.008em}
-.bajada{margin-top:10px;font-weight:400;font-size:19px;line-height:30px}
-.amenities{margin-top:0;color:var(--caliza)}
+.bajada{margin-top:12px;font-weight:400;font-size:19px;line-height:28px}
+.amenities{margin-top:2px;color:var(--caliza)}
 
 /* Llamado a la acción: franja verde de ancho completo, como en noviembre */
 .cta{height:100px;display:flex;align-items:center;justify-content:center;background:var(--musgo);color:var(--lino);text-decoration:none;white-space:nowrap}
@@ -48,14 +48,14 @@ img{display:block}
 .cta-txt{font-weight:600;font-size:26px;letter-spacing:.005em}
 
 /* Pie institucional: marcas centradas como en noviembre */
-.pie{height:132px;padding-top:16px;display:flex;flex-direction:column;align-items:center}
-.marcas{display:flex;align-items:flex-start;justify-content:center;gap:40px}
+.pie{height:152px;padding-top:16px;display:flex;flex-direction:column;align-items:center}
+.marcas{display:flex;align-items:flex-start;justify-content:center;gap:56px}
 .marca{display:flex;flex-direction:column;align-items:center;height:62px}
 .marca span{font-weight:500;font-size:10.5px;line-height:1;letter-spacing:.2em;margin-right:-.2em;text-transform:uppercase;white-space:nowrap;color:var(--caliza)}
 .marca img{margin-top:auto}
-.marca .raices{width:178px;margin-bottom:3px}
-.marca .gyd{height:37px}
+.marca .raices{width:178px;margin-bottom:2px}
+.marca .gyd{height:40px}
 .marcas .vl{width:1px;height:62px;background:var(--arena);opacity:.7}
 .contacto{margin-top:12px;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:17px;line-height:20px;letter-spacing:.01em;color:var(--caliza);white-space:nowrap}
-.contacto img{width:20px;height:20px;margin-right:9px}
+.contacto img{width:18px;height:18px;margin-right:8px}
 .contacto span+span{margin-left:40px}
