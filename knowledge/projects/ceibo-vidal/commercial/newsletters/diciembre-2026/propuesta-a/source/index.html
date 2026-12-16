@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ceibo Vidal — Newsletter diciembre 2026 · Propuesta A · pieza 800 × 1440 px</title>
+<!-- Fuente de la pieza para WhatsApp (JPG) y PDF. Exportar con: node export.cjs
+     {{whatsapp_url}} y {{whatsapp_visible}} se completan desde config.cjs al exportar.
+     La sección .hero (titular y fachada) también se exporta sola: es la imagen principal del email. -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="pieza">
+
+  <header class="cab">
+    <img class="cab-logo" src="assets/ceibo_logo_lino.png" alt="Ceibo">
+    <p class="cab-dir"><b>Vidal 3849</b><span>Saavedra</span></p>
+  </header>
+
+  <section class="hero">
+    <h1 class="tit">
+      <span>Tu próximo departamento</span>
+      <span class="verde">está en Saavedra.</span>
+    </h1>
+    <div class="fachada">
+      <img src="assets/fachada_ceibo_vidal.jpg" alt="Fachada de Ceibo Vidal, con balcones y vegetación en cada piso.">
+      <i class="velo velo-sup"></i>
+      <i class="velo velo-inf"></i>
+    </div>
+  </section>
+
+  <section class="info">
+    <p class="gancho">Una oportunidad única de inversión</p>
+    <p class="bajada">Solo 12 departamentos de 1, 2 y 3 ambientes, todos con balcón.</p>
+    <p class="bajada amenities">Terraza común con parrilla y jacuzzi.</p>
+  </section>
+
+  <a class="cta" href="{{whatsapp_url}}">
+    <img class="cta-ico" src="assets/icon_whatsapp.png" alt="WhatsApp">
+    <span class="cta-txt">Pedí planos y valores</span>
+    <i class="cta-vl"></i>
+    <span class="cta-tel">{{whatsapp_visible}}</span>
+  </a>
+
+  <footer class="pie">
+    <div class="marcas">
+      <div class="marca">
+        <span>Desarrolla</span>
+        <img class="raices" src="assets/raices_logo_texto_caliza.png" alt="Raíces Developers">
+      </div>
+      <i class="vl"></i>
+      <div class="marca">
+        <span>Con el respaldo de</span>
+        <img class="gyd" src="assets/gyd_logo_blanco.png" alt="G&amp;D Developers">
+      </div>
+    </div>
+    <p class="legal">Imágenes ilustrativas</p>
+  </footer>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ceibo Vidal — Newsletter diciembre 2026 · pieza 800 px</title>
+<!-- Fuente de la pieza para WhatsApp (JPG) y PDF. Exportar con: node export.cjs
+     {{whatsapp_url}} y {{whatsapp_visible}} se completan desde config.cjs al exportar. -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="pieza">
+
+  <header class="cab">
+    <img class="cab-logo" src="assets/ceibo_logo_lino.png" alt="Ceibo">
+    <p class="cab-dir"><b>Vidal 3849</b><span>Saavedra</span></p>
+  </header>
+
+  <section class="msg">
+    <h1 class="tit">
+      <span class="tit-a">Tu próximo departamento</span>
+      <span class="tit-b">está en <i>CEIBO</i> Vidal</span>
+    </h1>
+    <i class="filete"></i>
+    <p class="gancho">Oportunidad única de inversión en Saavedra</p>
+    <p class="bajada">Solo 12 departamentos de 1, 2 y 3 ambientes, todos con balcón.</p>
+    <a class="cta" href="{{whatsapp_url}}"><img src="assets/icon_whatsapp.png" alt="">Pedí planos y valores</a>
+    <p class="tel">WhatsApp {{whatsapp_visible}}</p>
+  </section>
+
+  <figure class="fachada">
+    <img src="assets/fachada_ceibo_vidal.jpg" alt="Fachada de Ceibo Vidal, con balcones y vegetación en cada piso.">
+    <figcaption class="amenity">Terraza común con parrilla y jacuzzi</figcaption>
+  </figure>
+
+  <footer class="pie">
+    <div class="marcas">
+      <div class="marca"><span>Desarrolla</span><img class="raices" src="assets/raices_logo_texto_caliza.png" alt="Raíces Developers"></div>
+      <i class="vl"></i>
+      <div class="marca"><span>Con el respaldo de</span><img class="gyd" src="assets/gyd_logo_blanco.png" alt="G&amp;D Developers"></div>
+    </div>
+    <p class="legal">Imágenes ilustrativas</p>
+  </footer>
+
+</main>
+</body>
+</html>

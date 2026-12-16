@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light only">
+  <title>{{asunto}}</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <style>
+    td, th, div, p, a, h1, h2, span { font-family: Arial, Helvetica, sans-serif !important; }
+  </style>
+  <![endif]-->
+  <style>
+    :root { color-scheme: light only; supported-color-schemes: light only; }
+
+    /* Tipografía institucional como mejora progresiva (Apple Mail, iOS Mail).
+       Gmail y Outlook usan los fallbacks declarados inline. */
+    /* webfonts:inicio */
+    @media screen {
+      @font-face {
+        font-family: 'M PLUS U';
+        font-style: normal;
+        font-weight: 300 500;
+        font-display: swap;
+        src: url(https://fonts.gstatic.com/s/mplusu/v2/-W_9XJfyAgH86Tq6MuofTkYBeZ0l.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'Montserrat';
+        font-style: normal;
+        font-weight: 400 600;
+        font-display: swap;
+        src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+    }
+    /* webfonts:fin */
+
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    table { border-collapse: collapse; }
+    img { -ms-interpolation-mode: bicubic; border: 0; line-height: 100%; outline: none; text-decoration: none; }
+    body { margin: 0; padding: 0; width: 100% !important; }
+    a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; }
+
+    /* Gmail en modo oscuro. Los fondos Carbón quedan fijos (background-image en cada celda), así los logos
+       claros no se pierden; estas dos capas evitan que Gmail oscurezca el texto claro que va encima.
+       «u + .body» solo existe dentro de Gmail: el resto de los clientes ignora estas reglas. */
+    u + .body .gm-s { background: #000; mix-blend-mode: screen; }
+    u + .body .gm-d { background: #000; mix-blend-mode: difference; }
+
+    @media screen and (max-width: 620px) {
+      .outer { padding: 0 !important; }
+      .s-cab { padding: 15px 22px !important; }
+      .cab-logo { width: 92px !important; }
+      .s-info { padding: 0 22px 32px !important; }
+      .gancho { font-size: 22px !important; line-height: 29px !important; }
+      .s-pie { padding: 0 22px !important; }
+      .s-legal { padding: 18px 22px 26px !important; }
+      .pie-l { padding-right: 20px !important; }
+      .pie-r { padding-left: 20px !important; }
+      .pie-raices { width: 130px !important; }
+    }
+    @media screen and (max-width: 359px) {
+      .s-info { padding: 0 18px 30px !important; }
+      .s-pie { padding: 0 18px !important; }
+      .s-legal { padding: 18px 18px 24px !important; }
+      .gancho { font-size: 20px !important; line-height: 27px !important; }
+      .bajada { font-size: 14px !important; line-height: 22px !important; }
+      .cta { padding-left: 18px !important; font-size: 11px !important; letter-spacing: 0.16em !important; }
+      .cta-f { padding-left: 14px !important; padding-right: 16px !important; }
+      .pie-l { padding-right: 14px !important; }
+      .pie-r { padding-left: 14px !important; }
+      .pie-raices { width: 112px !important; }
+      .pie-gyd { width: 52px !important; }
+      .pie-lbl { font-size: 8px !important; letter-spacing: 0.14em !important; }
+    }
+  </style>
+</head>
+<body class="body" style="margin:0;padding:0;background-color:#E8E3DA;">
+  <!-- Preheader -->
+  <div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
+    {{preheader}}
+    {{preheader_relleno}}
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#E8E3DA" style="background-color:#E8E3DA;">
+    <tr>
+      <td class="outer" align="center" style="padding:32px 16px;">
+        <!--[if mso]><table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#101210" style="width:100%;max-width:600px;margin:0 auto;background-color:#101210;">
+
+          <!-- A. Encabezado · Logo de Ceibo y dirección -->
+          <tr>
+            <td class="s-cab" bgcolor="#101210" style="background-color:#101210;background-image:linear-gradient(#101210,#101210);padding:17px 36px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;">
+                <tr>
+                  <td align="left" valign="middle">
+                    <img class="cab-logo" src="{{public_url}}/ceibo_logo_lino.png" width="104" alt="CEIBO" style="display:block;width:104px;height:auto;border:0;font-family:'M PLUS U','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:24px;line-height:40px;font-weight:300;letter-spacing:0.08em;color:#F0EDE6;">
+                  </td>
+                  <td align="right" valign="middle">
+                    <div class="gm-s"><div class="gm-d">
+                      <p style="margin:0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;line-height:14px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#F0EDE6;">Vidal 3849</p>
+                      <p style="margin:5px 0 0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:9.5px;line-height:12px;font-weight:500;letter-spacing:0.3em;text-transform:uppercase;color:#D1C7BA;">Saavedra</p>
+                    </div></div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- B. Fachada con el titular superpuesto.
+               La imagen ya trae el velo y el titular compuestos en la tipografía institucional (sale de la pieza,
+               con export.cjs), así se ve igual en todos los clientes. Si las imágenes están bloqueadas,
+               el titular se lee en el texto alternativo. -->
+          <tr>
+            <td bgcolor="#101210" style="background-color:#101210;background-image:linear-gradient(#101210,#101210);padding:0;font-size:0;line-height:0;">
+              <img src="{{public_url}}/hero_ceibo_vidal.jpg" width="600" alt="Tu próximo departamento está en CEIBO Vidal. Fachada del edificio, con balcones y vegetación en cada piso. Imagen ilustrativa." style="display:block;width:100%;max-width:600px;height:auto;border:0;font-family:'M PLUS U','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:24px;line-height:32px;font-weight:300;color:#F0EDE6;">
+            </td>
+          </tr>
+
+          <!-- C. Gancho comercial y llamado a la acción -->
+          <tr>
+            <td class="s-info" align="left" bgcolor="#101210" style="background-color:#101210;background-image:linear-gradient(#101210,#101210);padding:0 36px 34px;">
+              <div class="gm-s"><div class="gm-d">
+                <p class="gancho" style="margin:4px 0 0;font-family:'M PLUS U','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:23px;line-height:30px;font-weight:300;letter-spacing:-0.008em;color:#F0EDE6;">
+                  Oportunidad única de inversión en&nbsp;Saavedra
+                </p>
+                <p class="bajada" style="margin:8px 0 0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;font-weight:400;color:#D1C7BA;">
+                  Solo 12 departamentos de 1, 2 y 3&nbsp;ambientes, todos con&nbsp;balcón.<br>Terraza común con parrilla y&nbsp;jacuzzi.
+                </p>
+              </div></div>
+
+              <!-- Botón: abre WhatsApp con el mensaje precompletado -->
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:24px 0 0;">
+                <tr>
+                  <td style="border:1px solid #C4A97D;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td valign="middle" style="padding:0;mso-padding-alt:17px 0 17px 24px;">
+                          <div class="gm-s"><div class="gm-d">
+                            <a class="cta" href="{{whatsapp_url}}" target="_blank" style="display:block;padding:17px 0 17px 24px;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;white-space:nowrap;color:#F0EDE6;text-decoration:none;">Pedí planos y valores</a>
+                          </div></div>
+                        </td>
+                        <td valign="middle" style="padding:0;mso-padding-alt:0 22px 0 18px;">
+                          <a class="cta-f" href="{{whatsapp_url}}" target="_blank" style="display:block;padding:20px 22px 21px 18px;text-decoration:none;"><img src="{{public_url}}/icon_flecha.png" width="26" height="9" alt="" style="display:block;width:26px;height:9px;border:0;"></a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+              <div class="gm-s"><div class="gm-d">
+                <p style="margin:13px 0 0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;letter-spacing:0.03em;color:#D1C7BA;">
+                  WhatsApp&nbsp; <a href="{{whatsapp_url}}" target="_blank" style="color:#F0EDE6;text-decoration:none;white-space:nowrap;">{{whatsapp_visible}}</a>
+                </p>
+              </div></div>
+            </td>
+          </tr>
+
+          <!-- D. Pie institucional -->
+          <tr>
+            <td class="s-pie" align="left" bgcolor="#101210" style="background-color:#101210;background-image:linear-gradient(#101210,#101210);padding:0 36px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;">
+                <tr><td height="1" bgcolor="#2B2E29" style="height:1px;background-color:#2B2E29;font-size:0;line-height:0;">&nbsp;</td></tr>
+              </table>
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:19px 0 0;">
+                <tr>
+                  <td class="pie-l" align="left" valign="top" style="padding:0 26px 12px 0;"><div class="gm-s"><div class="gm-d"><p class="pie-lbl" style="margin:0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:8.5px;line-height:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;white-space:nowrap;color:#D1C7BA;">Desarrolla</p></div></div></td>
+                  <td width="1" rowspan="2" bgcolor="#8E7C5C" style="width:1px;background-color:#8E7C5C;font-size:0;line-height:0;">&nbsp;</td>
+                  <td class="pie-r" align="left" valign="top" style="padding:0 0 12px 26px;"><div class="gm-s"><div class="gm-d"><p class="pie-lbl" style="margin:0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:8.5px;line-height:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;white-space:nowrap;color:#D1C7BA;">Con el respaldo de</p></div></div></td>
+                </tr>
+                <tr>
+                  <td class="pie-l" align="left" valign="middle" style="padding:0 26px 0 0;">
+                    <a href="{{sitio}}" target="_blank" style="text-decoration:none;">
+                      <img class="pie-raices" src="{{public_url}}/raices_logo_texto_caliza.png" width="138" alt="Raíces Developers" style="display:block;width:138px;height:auto;border:0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#D1C7BA;">
+                    </a>
+                  </td>
+                  <td class="pie-r" align="left" valign="middle" style="padding:0 0 0 26px;">
+                    <img class="pie-gyd" src="{{public_url}}/gyd_logo_blanco.png" width="58" alt="G&amp;D Developers" style="display:block;width:58px;height:auto;border:0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#F8F7F4;">
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="s-legal" align="left" bgcolor="#101210" style="background-color:#101210;background-image:linear-gradient(#101210,#101210);padding:20px 36px 26px;">
+              <div class="gm-s"><div class="gm-d">
+                <p style="margin:0;font-family:Montserrat,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:10px;line-height:16px;font-weight:400;letter-spacing:0.04em;color:#7C7D76;">
+                  Imágenes ilustrativas.&nbsp;&nbsp;·&nbsp;&nbsp;<a href="{{unsubscribe_url}}" style="color:#7C7D76;text-decoration:underline;">Desuscribirme</a>
+                </p>
+              </div></div>
+            </td>
+          </tr>
+
+        </table>
+        <!--[if mso]></td></tr></table><![endif]-->
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

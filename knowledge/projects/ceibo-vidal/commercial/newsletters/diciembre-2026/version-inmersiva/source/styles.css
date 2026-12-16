@@ -1,0 +1,61 @@
+/* Pieza de 800 px (JPG para WhatsApp y PDF). Todo sobre Carbón: encabezado, fachada con el titular
+   superpuesto, bloque comercial y pie. El alto sale del contenido (export.cjs lo mide): hoy 1500 px.
+   Los cuerpos están pensados para leerse en un teléfono, donde la pieza se ve a ~47 % de su tamaño. */
+@font-face{font-family:'Montserrat';font-weight:300 700;src:url(../../../instagram/fonts/montserrat-400.woff2) format('woff2');}
+@font-face{font-family:'M PLUS U';font-weight:300 700;src:url(../../../instagram/fonts/mplus-u-400.woff2) format('woff2');}
+
+:root{
+  --carbon:#101210; --lino:#F0EDE6; --caliza:#D1C7BA; --arena:#C4A97D;
+  --margen:48px;   /* eje izquierdo: logo, titular, textos, botón y marcas */
+  --cielo:36px;    /* Carbón entre el encabezado y el borde superior del render: aire para el titular */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:800px;background:var(--carbon);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+img{display:block}
+.pieza{width:800px;overflow:hidden;background:var(--carbon);color:var(--lino);font-family:Montserrat,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+
+/* Encabezado */
+.cab{height:90px;padding:0 var(--margen);display:flex;align-items:center;justify-content:space-between}
+.cab-logo{height:50px;width:auto}
+.cab-dir{text-align:right;text-transform:uppercase;line-height:1}
+.cab-dir b{display:block;font-weight:600;font-size:16px;letter-spacing:.2em;margin-right:-.2em}
+.cab-dir span{display:block;margin-top:8px;font-weight:500;font-size:12px;letter-spacing:.3em;margin-right:-.3em;color:var(--caliza)}
+
+/* Fachada con el titular superpuesto.
+   El render (800 × 952, con el pie ya fundido en Carbón) arranca --cielo px debajo del encabezado.
+   El velo es Carbón pleno sobre ese tramo (oculta el borde del render) y se disuelve en 215 px,
+   antes del remate del edificio, que queda 43 px por debajo de la segunda línea del titular. */
+.hero{position:relative;height:calc(var(--cielo) + 952px);overflow:hidden}
+.hero-img{position:absolute;left:0;top:var(--cielo);width:800px;height:auto}
+.hero-velo{position:absolute;left:0;top:0;width:800px;height:calc(var(--cielo) + 215px);
+  background:linear-gradient(180deg,
+    rgba(16,18,16,1) 0,
+    rgba(16,18,16,1) var(--cielo),
+    rgba(16,18,16,.86) calc(var(--cielo) + 34px),
+    rgba(16,18,16,.62) calc(var(--cielo) + 92px),
+    rgba(16,18,16,.30) calc(var(--cielo) + 150px),
+    rgba(16,18,16,0) 100%)}
+.tit{position:absolute;left:var(--margen);top:48px;font-family:'M PLUS U',Montserrat,sans-serif;font-weight:300;font-size:46px;line-height:56px;letter-spacing:-.012em;text-shadow:0 0 28px rgba(16,18,16,.55)}
+.tit span{display:block;white-space:nowrap}
+.tit i{font-style:normal;letter-spacing:.04em}
+
+/* Bloque comercial: sube sobre el tramo fundido del render */
+.info{position:relative;margin-top:-18px;padding:0 var(--margen) 46px}
+.gancho{font-family:'M PLUS U',Montserrat,sans-serif;font-weight:300;font-size:30px;line-height:38px;letter-spacing:-.008em}
+.bajada{margin-top:10px;font-weight:400;font-size:19px;line-height:30px;color:var(--caliza)}
+.accion{margin-top:37px;display:flex;align-items:center;gap:32px}
+.cta{display:inline-flex;align-items:center;gap:24px;height:64px;padding:0 28px 0 32px;border:1px solid var(--arena);color:var(--lino);font-weight:600;font-size:17px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.cta svg{width:34px;height:12px;fill:none;stroke:var(--arena);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.tel{font-weight:500;font-size:19px;line-height:24px;letter-spacing:.03em;white-space:nowrap}
+.tel span{display:block;margin-bottom:3px;font-size:11px;line-height:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--caliza)}
+
+/* Pie institucional */
+.pie{margin:0 var(--margen);padding:28px 0 32px;border-top:1px solid #2B2E29;display:flex;align-items:flex-end;justify-content:space-between}
+.marcas{display:flex;align-items:flex-start;gap:36px}
+.marca{display:flex;flex-direction:column;align-items:flex-start;height:64px}
+.marca span{font-weight:500;font-size:10.5px;line-height:1;letter-spacing:.2em;text-transform:uppercase;color:var(--caliza)}
+.marca img{margin-top:auto}
+.marca .raices{width:184px;margin-bottom:3px}
+.marca .gyd{height:37px}
+.marcas .vl{width:1px;height:64px;background:var(--arena);opacity:.7}
+.legal{font-weight:400;font-size:10.5px;line-height:14px;letter-spacing:.06em;color:#7C7D76}

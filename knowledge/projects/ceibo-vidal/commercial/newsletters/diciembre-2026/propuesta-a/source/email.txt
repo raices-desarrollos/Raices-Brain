@@ -1,0 +1,18 @@
+{{preheader}}
+
+CEIBO · Vidal 3849 · Saavedra
+
+Tu próximo departamento está en Saavedra.
+
+UNA OPORTUNIDAD ÚNICA DE INVERSIÓN
+Solo 12 departamentos de 1, 2 y 3 ambientes, todos con balcón.
+Terraza común con parrilla y jacuzzi.
+
+Pedí planos y valores por WhatsApp ({{whatsapp_visible}}):
+{{whatsapp_url}}
+
+Desarrolla: Raíces Developers
+Con el respaldo de: G&D Developers
+
+Imágenes ilustrativas.
+Desuscribirme: {{unsubscribe_url}}
